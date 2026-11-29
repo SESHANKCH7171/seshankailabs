@@ -162,14 +162,14 @@ export default function ThreePillars() {
         </article>
 
         {/* PILLAR 3: Custom AI Employees */}
-        <article className="group flex flex-col justify-between rounded-sm border border-harbor-line bg-harbor-navy/90 p-7 transition-all duration-300 hover:border-teal-signal/60 hover:shadow-luxury">
+        <article className="group flex flex-col justify-between rounded-sm border border-harbor-line bg-harbor-navy/90 p-7 transition-all duration-300 hover:border-amber-gold/60 hover:shadow-luxury">
           <div>
             <div className="flex items-center justify-between">
-              <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-tactical text-teal-signal">
+              <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-tactical text-amber-gold">
                 <Cpu size={14} />
                 PILLAR 03
               </span>
-              <span className="rounded-sm border border-harbor-line bg-obsidian px-2 py-0.5 font-mono text-[10px] uppercase tracking-tactical text-alabaster-ash">
+              <span className="rounded-sm border border-amber-mid bg-amber-dim px-2 py-0.5 font-mono text-[10px] uppercase tracking-tactical text-amber-light">
                 SUB-200MS SLA
               </span>
             </div>
@@ -184,15 +184,15 @@ export default function ThreePillars() {
 
             <ul className="mt-6 space-y-2.5 border-t border-harbor-line pt-5 text-xs text-alabaster-muted">
               <li className="flex items-start gap-2">
-                <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-teal-signal" />
+                <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-amber-gold" />
                 <span>891ms WebRTC Voice Copilots (Arabic &amp; English)</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-teal-signal" />
+                <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-amber-gold" />
                 <span>Strict Pydantic v2 schemas + PyRIT security hardening</span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-teal-signal" />
+                <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-amber-gold" />
                 <span>GCC / UK compliance-ready (UAE FTA, SAMA, CBUAE)</span>
               </li>
             </ul>
@@ -201,7 +201,7 @@ export default function ThreePillars() {
           <div className="mt-8 flex items-center justify-between pt-4 border-t border-harbor-line/60">
             <Link
               to="/engineering"
-              className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-tactical text-teal-signal hover:text-alabaster"
+              className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-tactical text-amber-gold hover:text-amber-light"
             >
               Inspect Engineering &amp; Proof
               <ArrowUpRight size={14} />
