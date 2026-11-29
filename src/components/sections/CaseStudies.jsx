@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { demoData } from "../../data/sections.js";
@@ -39,72 +40,63 @@ export default function CaseStudies() {
   return (
     <section
       id="proof"
-      className="relative z-10 mx-auto max-w-6xl px-5 py-28 sm:px-8 lg:px-10 scroll-mt-28"
+      className="relative z-10 mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:px-10 scroll-mt-24"
     >
-      {/* Section header */}
-      <p className="font-mono text-xs uppercase tracking-tactical text-tactical-red">
-        TELEMETRY &amp; PROOF
-      </p>
-      <h2 className="mt-5 max-w-2xl font-display text-3xl font-semibold leading-tight text-white sm:text-5xl">
+      <p className="eyebrow">TELEMETRY &amp; GOVERNANCE</p>
+      <h2 className="mt-4 max-w-2xl font-display text-3xl font-bold leading-tight text-alabaster sm:text-4xl">
         Deterministic Architecture Benchmarks
       </h2>
 
-      {/* Demo mode banner */}
-      <div className="mt-4 inline-flex items-center gap-3 border border-industrial-line bg-industrial-panel px-4 py-2">
-        <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-ember-glow" />
-        <span className="font-mono text-xs uppercase tracking-tactical text-industrial-ash">
+      <div className="mt-4 inline-flex items-center gap-3 rounded-sm border border-harbor-line bg-harbor-navy px-4 py-2">
+        <span className="inline-block h-2 w-2 rounded-full bg-teal-signal" />
+        <span className="font-mono text-xs uppercase tracking-tactical text-alabaster-ash">
           VERIFIED DATA — CONTINUOUS INTEGRATION &amp; PYRIT RED-TEAM TELEMETRY
         </span>
       </div>
 
-      {/* Data table */}
       <div
         ref={tableRef}
-        className="mt-8 overflow-hidden border border-industrial-line bg-industrial-panel"
+        className="mt-8 overflow-hidden rounded-sm border border-harbor-line bg-harbor-navy/90"
       >
-        {/* Table header */}
-        <div className="hidden grid-cols-[1.1fr_1.3fr_1.3fr_1fr] border-b border-industrial-line px-5 py-3 md:grid">
+        <div className="hidden grid-cols-[1.1fr_1.3fr_1.3fr_1fr] border-b border-harbor-line bg-obsidian-deep px-5 py-3 md:grid">
           {COLUMNS.map((col) => (
             <span
               key={col}
-              className="font-mono text-[11px] uppercase tracking-tactical text-ember-glow"
+              className="font-mono text-[11px] uppercase tracking-tactical text-amber-gold"
             >
               {col}
             </span>
           ))}
         </div>
 
-        {/* Table rows */}
-        <div className="divide-y divide-industrial-line">
+        <div className="divide-y divide-harbor-line">
           {demoData.map((row) => (
             <div
               key={row.id}
               data-row
-              className="group grid grid-cols-1 gap-2 px-5 py-4 text-sm transition-colors hover:bg-tactical-redDim/40 md:grid-cols-[1.1fr_1.3fr_1.3fr_1fr] md:gap-3"
+              className="group grid grid-cols-1 gap-2 px-5 py-4 text-sm transition-colors hover:bg-amber-dim/40 md:grid-cols-[1.1fr_1.3fr_1.3fr_1fr] md:gap-3"
             >
-              <span className="font-mono text-tactical-red">{row.id}</span>
-              <span className="text-industrial-silver">{row.doc}</span>
-              <span className="font-mono text-ember-glow">{row.param}</span>
-              <span className="font-mono text-white">{row.confidence}</span>
+              <span className="font-mono text-amber-gold">{row.id}</span>
+              <span className="text-alabaster-muted">{row.doc}</span>
+              <span className="font-mono text-teal-signal">{row.param}</span>
+              <span className="font-mono text-alabaster">{row.confidence}</span>
             </div>
           ))}
         </div>
       </div>
 
-      {/* CTA below table */}
       <div className="mt-8 max-w-2xl">
-        <p className="text-base leading-8 text-industrial-silver">
+        <p className="text-base leading-8 text-alabaster-muted">
           Every architecture is validated with automated DeepEval regression suites,
           adversarial PyRIT testing, and low-latency Redis semantic caching.
         </p>
-        <a
-          href="#contact"
-          className="mt-5 inline-flex items-center gap-2 border border-tactical-red bg-tactical-redDim px-5 py-3 font-mono text-sm uppercase tracking-tactical text-tactical-red shadow-tactical transition-all duration-300 hover:bg-tactical-red hover:text-stealth-black"
-          aria-label="Request custom architecture review"
+        <Link
+          to="/#contact"
+          className="mt-5 inline-flex items-center gap-2 rounded-sm border border-amber-gold bg-amber-dim px-5 py-3 font-mono text-sm uppercase tracking-tactical text-amber-gold transition-all duration-300 hover:bg-amber-gold hover:text-obsidian"
         >
-          DISCUSS ARCHITECTURE / REQUEST CODE
+          START A CONVERSATION
           <ArrowUpRight size={16} />
-        </a>
+        </Link>
       </div>
     </section>
   );

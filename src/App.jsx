@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
-import { useLocation } from "react-router-dom";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { useLocation, BrowserRouter, Routes, Route } from "react-router-dom";
 import { Analytics } from "@vercel/analytics/react";
 import NavBar from "./components/NavBar.jsx";
 import HomePage from "./pages/HomePage.jsx";
+import EngineeringPage from "./pages/EngineeringPage.jsx";
 import ArchitectureDetailPage from "./pages/ArchitectureDetailPage.jsx";
 import BlogIndexPage from "./pages/BlogIndexPage.jsx";
 import BlogPostPage from "./pages/BlogPostPage.jsx";
@@ -50,17 +50,16 @@ export default function App() {
       <Analytics />
       <main
         data-scroll-root
-        className="scan-overlay relative min-h-screen overflow-hidden bg-stealth-black text-industrial-silver font-sans"
+        className="relative min-h-screen overflow-hidden bg-obsidian text-alabaster-muted font-sans"
       >
-        {/* Ambient Grid overlay */}
-        <div className="fixed inset-0 bg-scan-grid bg-[length:40px_40px] opacity-40 pointer-events-none" />
-        {/* Vignette gradient */}
-        <div className="fixed inset-0 bg-gradient-to-b from-stealth-black/5 via-stealth-black/60 to-stealth-black pointer-events-none" />
+        {/* Subtle executive ambient vignette */}
+        <div className="fixed inset-0 bg-gradient-to-b from-harbor-navy/25 via-transparent to-obsidian-deep/80 pointer-events-none" />
 
         <NavBar />
 
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/engineering" element={<EngineeringPage />} />
           <Route path="/outbound" element={<OutboundPage />} />
           <Route path="/architectures/:id" element={<ArchitectureDetailPage />} />
           <Route path="/blog" element={<BlogIndexPage />} />
@@ -69,17 +68,17 @@ export default function App() {
         </Routes>
 
         {/* Global Persistent Footer */}
-        <footer className="relative z-10 border-t border-industrial-line bg-stealth-deep">
+        <footer className="relative z-10 border-t border-harbor-line bg-obsidian-deep">
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-10 sm:flex-row sm:px-8 lg:px-10">
-            <span className="font-display text-xs tracking-tactical text-industrial-ash">
+            <span className="font-display text-xs font-semibold tracking-tactical text-alabaster-ash">
               © 2026 SESHANK AI LABS
             </span>
-            <span className="font-mono text-xs tracking-tactical text-industrial-ash">
-              AI AGENT SYSTEMS ARCHITECT · GCC &amp; UK CORRIDOR
+            <span className="font-mono text-xs tracking-tactical text-alabaster-ash">
+              GROWTH INFRASTRUCTURE · EXECUTIVE SITES · AI EMPLOYEES
             </span>
             <a
               href="mailto:seshank@seshankailabs.com"
-              className="font-mono text-xs text-industrial-ash transition-colors hover:text-tactical-red"
+              className="font-mono text-xs text-alabaster-ash transition-colors hover:text-amber-gold"
             >
               seshank@seshankailabs.com
             </a>

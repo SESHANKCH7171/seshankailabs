@@ -11,25 +11,21 @@ function HexNexusLogo() {
       className="h-5 w-5 transition-transform duration-300 group-hover:scale-110"
       aria-hidden="true"
     >
-      {/* Outer Hexagon */}
       <polygon
         points="16,3 28,10 28,24 16,31 4,24 4,10"
-        stroke="#FF1A1A"
+        stroke="#C88A2E"
         strokeWidth="1.6"
         strokeLinejoin="round"
         className="opacity-90"
       />
-      {/* Tri-Radial Vector Routing Paths */}
-      <line x1="16" y1="17" x2="28" y2="10" stroke="#FF4444" strokeWidth="1.3" strokeDasharray="2 2" />
-      <line x1="16" y1="17" x2="16" y2="31" stroke="#FF4444" strokeWidth="1.3" strokeDasharray="2 2" />
-      <line x1="16" y1="17" x2="4" y2="10" stroke="#FF4444" strokeWidth="1.3" strokeDasharray="2 2" />
-      {/* Three Satellite Vertex Nodes */}
-      <circle cx="28" cy="10" r="1.8" fill="#FF1A1A" />
-      <circle cx="16" cy="31" r="1.8" fill="#FF1A1A" />
-      <circle cx="4" cy="10" r="1.8" fill="#FF1A1A" />
-      {/* Central Orchestrator Core */}
-      <circle cx="16" cy="17" r="4.5" fill="#0A0A0A" stroke="#FF1A1A" strokeWidth="1.4" />
-      <circle cx="16" cy="17" r="2.2" fill="#FF4444" className="animate-pulse" />
+      <line x1="16" y1="17" x2="28" y2="10" stroke="#E0A64B" strokeWidth="1.3" strokeDasharray="2 2" />
+      <line x1="16" y1="17" x2="16" y2="31" stroke="#E0A64B" strokeWidth="1.3" strokeDasharray="2 2" />
+      <line x1="16" y1="17" x2="4" y2="10" stroke="#E0A64B" strokeWidth="1.3" strokeDasharray="2 2" />
+      <circle cx="28" cy="10" r="1.8" fill="#C88A2E" />
+      <circle cx="16" cy="31" r="1.8" fill="#C88A2E" />
+      <circle cx="4" cy="10" r="1.8" fill="#C88A2E" />
+      <circle cx="16" cy="17" r="4.5" fill="#0B0F17" stroke="#C88A2E" strokeWidth="1.4" />
+      <circle cx="16" cy="17" r="2.2" fill="#2DD4BF" />
     </svg>
   );
 }
@@ -42,18 +38,16 @@ export default function NavBar() {
   const navigate = useNavigate();
 
   const isHome = location.pathname === "/";
-  const isOutbound = location.pathname === "/outbound";
+  const isEngineering = location.pathname === "/engineering";
   const isBlog = location.pathname.startsWith("/blog");
   const isArchitecture = location.pathname.startsWith("/architectures");
 
-  /* ---- Scroll detection for navbar background ---- */
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  /* ---- Scroll-spy via IntersectionObserver (only on home) ---- */
   useEffect(() => {
     if (!isHome) return undefined;
     const observers = [];
@@ -90,7 +84,7 @@ export default function NavBar() {
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
           scrolled || !isHome
-            ? "border-b border-industrial-line bg-industrial-panelGlass backdrop-blur-md"
+            ? "border-b border-harbor-line bg-harbor-glass backdrop-blur-md"
             : "bg-transparent"
         }`}
       >
@@ -101,10 +95,10 @@ export default function NavBar() {
             onClick={() => {
               if (isHome) window.scrollTo({ top: 0, behavior: "smooth" });
             }}
-            className="flex items-center gap-3 font-display text-sm tracking-tactical text-white"
+            className="group flex items-center gap-3 font-display text-sm font-bold tracking-tactical text-alabaster"
             aria-label="Seshank AI Labs — Home"
           >
-            <span className="grid h-9 w-9 place-items-center border border-tactical-red/50 bg-tactical-redDim text-tactical-red shadow-tactical">
+            <span className="grid h-9 w-9 place-items-center rounded-sm border border-amber-gold/40 bg-amber-dim text-amber-gold shadow-gold">
               <HexNexusLogo />
             </span>
             SESHANK AI LABS
@@ -119,9 +113,9 @@ export default function NavBar() {
                   key={s.id}
                   onClick={() => handleNavClick(s.id)}
                   className={`px-3 py-2 font-mono text-xs uppercase tracking-tactical transition-colors ${
-                    activeSection === s.id && !isBlog
-                      ? "text-tactical-red font-semibold"
-                      : "text-industrial-ash hover:text-industrial-silver"
+                    activeSection === s.id && !isBlog && !isEngineering
+                      ? "text-amber-gold font-semibold"
+                      : "text-alabaster-ash hover:text-alabaster"
                   }`}
                 >
                   {s.label}
@@ -131,62 +125,63 @@ export default function NavBar() {
               <>
                 <Link
                   to="/"
-                  className="px-3 py-2 font-mono text-xs uppercase tracking-tactical text-industrial-ash hover:text-tactical-red transition-colors flex items-center gap-1.5"
+                  className="flex items-center gap-1.5 px-3 py-2 font-mono text-xs uppercase tracking-tactical text-alabaster-ash transition-colors hover:text-amber-gold"
                 >
                   <ArrowLeft size={13} />
-                  LAB HOME
+                  HOME
                 </Link>
                 <button
                   type="button"
+                  onClick={() => handleNavClick("services")}
+                  className="px-3 py-2 font-mono text-xs uppercase tracking-tactical text-alabaster-ash transition-colors hover:text-alabaster"
+                >
+                  SERVICES
+                </button>
+                <button
+                  type="button"
                   onClick={() => handleNavClick("lead-intelligence")}
-                  className={`px-3 py-2 font-mono text-xs uppercase tracking-tactical transition-colors ${
-                    isOutbound ? "text-tactical-red font-semibold" : "text-industrial-ash hover:text-industrial-silver"
-                  }`}
+                  className="px-3 py-2 font-mono text-xs uppercase tracking-tactical text-alabaster-ash transition-colors hover:text-alabaster"
                 >
                   B2B LEAD INTEL
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleNavClick("capabilities")}
-                  className={`px-3 py-2 font-mono text-xs uppercase tracking-tactical transition-colors ${
-                    isArchitecture ? "text-tactical-red font-semibold" : "text-industrial-ash hover:text-industrial-silver"
-                  }`}
-                >
-                  ARCHITECTURES
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleNavClick("proof")}
-                  className="px-3 py-2 font-mono text-xs uppercase tracking-tactical text-industrial-ash hover:text-industrial-silver transition-colors"
-                >
-                  TELEMETRY
                 </button>
               </>
             )}
 
-            {/* Dedicated Blog Link */}
+            {/* Engineering & Proof Link */}
+            <Link
+              to="/engineering"
+              className={`px-3 py-2 font-mono text-xs uppercase tracking-tactical transition-colors ${
+                isEngineering || isArchitecture
+                  ? "text-amber-gold font-semibold"
+                  : "text-alabaster-ash hover:text-alabaster"
+              }`}
+            >
+              ENGINEERING
+            </Link>
+
+            {/* Systems Engineering Dispatch */}
             <Link
               to="/blog"
               className={`px-3 py-2 font-mono text-xs uppercase tracking-tactical transition-colors ${
-                isBlog ? "text-tactical-red font-semibold" : "text-industrial-ash hover:text-industrial-silver"
+                isBlog ? "text-amber-gold font-semibold" : "text-alabaster-ash hover:text-alabaster"
               }`}
             >
-              PUBLICATIONS
+              DISPATCH
             </Link>
 
             <button
               type="button"
               onClick={() => handleNavClick("contact")}
-              className="ml-4 border border-tactical-red px-4 py-2 font-mono text-xs uppercase tracking-tactical text-tactical-red transition-colors hover:bg-tactical-redDim"
-              aria-label="Contact systems lab"
+              className="ml-4 rounded-sm border border-amber-gold bg-amber-dim px-4 py-2 font-mono text-xs uppercase tracking-tactical text-amber-gold transition-colors hover:bg-amber-gold hover:text-obsidian"
+              aria-label="Start a conversation"
             >
-              GET IN TOUCH
+              START A CONVERSATION
             </button>
           </nav>
 
           {/* Mobile hamburger */}
           <button
-            className="grid h-10 w-10 place-items-center text-industrial-silver md:hidden"
+            className="grid h-10 w-10 place-items-center text-alabaster-muted md:hidden"
             onClick={() => setMobileOpen(true)}
             aria-label="Open navigation menu"
           >
@@ -197,17 +192,17 @@ export default function NavBar() {
 
       {/* Mobile overlay */}
       {mobileOpen && (
-        <div className="fixed inset-0 z-[60] flex flex-col bg-stealth-deep/98 backdrop-blur-lg">
-          <div className="flex items-center justify-between px-5 py-4 sm:px-8 border-b border-industrial-line">
-            <span className="flex items-center gap-3 font-display text-sm tracking-tactical text-white">
-              <span className="grid h-8 w-8 place-items-center border border-tactical-red/50 bg-tactical-redDim text-tactical-red shadow-tactical">
+        <div className="fixed inset-0 z-[60] flex flex-col bg-obsidian/98 backdrop-blur-lg">
+          <div className="flex items-center justify-between border-b border-harbor-line px-5 py-4 sm:px-8">
+            <span className="flex items-center gap-3 font-display text-sm font-bold tracking-tactical text-alabaster">
+              <span className="grid h-8 w-8 place-items-center rounded-sm border border-amber-gold/40 bg-amber-dim text-amber-gold">
                 <HexNexusLogo />
               </span>
               SESHANK AI LABS
             </span>
             <button
               onClick={() => setMobileOpen(false)}
-              className="grid h-10 w-10 place-items-center text-industrial-silver"
+              className="grid h-10 w-10 place-items-center text-alabaster-muted"
               aria-label="Close navigation menu"
             >
               <X size={22} />
@@ -217,53 +212,55 @@ export default function NavBar() {
             <Link
               to="/"
               onClick={() => setMobileOpen(false)}
-              className="font-mono text-lg uppercase tracking-tactical text-white"
+              className="font-mono text-lg uppercase tracking-tactical text-alabaster"
             >
-              LAB HOME
+              HOME
             </Link>
             <button
               type="button"
+              onClick={() => handleNavClick("services")}
+              className="font-mono text-lg uppercase tracking-tactical text-amber-gold font-semibold"
+            >
+              3-PILLAR SERVICES
+            </button>
+            <button
+              type="button"
               onClick={() => handleNavClick("lead-intelligence")}
-              className="font-mono text-lg uppercase tracking-tactical text-tactical-red font-bold"
+              className="font-mono text-lg uppercase tracking-tactical text-alabaster-ash hover:text-amber-gold"
             >
               B2B LEAD INTELLIGENCE
             </button>
-            <button
-              type="button"
-              onClick={() => handleNavClick("capabilities")}
-              className="font-mono text-lg uppercase tracking-tactical text-industrial-ash hover:text-tactical-red"
+            <Link
+              to="/engineering"
+              onClick={() => setMobileOpen(false)}
+              className={`font-mono text-lg uppercase tracking-tactical ${
+                isEngineering ? "text-amber-gold" : "text-alabaster-ash hover:text-amber-gold"
+              }`}
             >
-              AI ARCHITECTURES
-            </button>
-            <button
-              type="button"
-              onClick={() => handleNavClick("proof")}
-              className="font-mono text-lg uppercase tracking-tactical text-industrial-ash hover:text-tactical-red"
-            >
-              TELEMETRY &amp; PROOF
-            </button>
-            <button
-              type="button"
-              onClick={() => handleNavClick("about")}
-              className="font-mono text-lg uppercase tracking-tactical text-industrial-ash hover:text-tactical-red"
-            >
-              ABOUT FOUNDER
-            </button>
+              ENGINEERING &amp; PROOF
+            </Link>
             <Link
               to="/blog"
               onClick={() => setMobileOpen(false)}
               className={`font-mono text-lg uppercase tracking-tactical ${
-                isBlog ? "text-tactical-red" : "text-industrial-ash hover:text-tactical-red"
+                isBlog ? "text-amber-gold" : "text-alabaster-ash hover:text-amber-gold"
               }`}
             >
-              PUBLICATIONS &amp; BLOG
+              SYSTEMS DISPATCH
             </Link>
             <button
               type="button"
-              onClick={() => handleNavClick("contact")}
-              className="mt-4 border border-tactical-red px-8 py-3 font-mono text-sm uppercase tracking-tactical text-tactical-red hover:bg-tactical-redDim"
+              onClick={() => handleNavClick("about")}
+              className="font-mono text-lg uppercase tracking-tactical text-alabaster-ash hover:text-amber-gold"
             >
-              GET IN TOUCH
+              ABOUT FOUNDER
+            </button>
+            <button
+              type="button"
+              onClick={() => handleNavClick("contact")}
+              className="mt-4 rounded-sm border border-amber-gold bg-amber-gold px-8 py-3 font-mono text-sm font-semibold uppercase tracking-tactical text-obsidian"
+            >
+              START A CONVERSATION
             </button>
           </nav>
         </div>

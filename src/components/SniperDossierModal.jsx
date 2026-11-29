@@ -76,22 +76,22 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
   };
 
   const inputClass =
-    "w-full border border-industrial-line bg-stealth-deep px-3.5 py-2.5 font-mono text-xs text-white placeholder:text-industrial-ash transition-colors focus:border-tactical-red focus:outline-none";
+    "w-full border border-harbor-line bg-obsidian-deep px-3.5 py-2.5 font-mono text-xs text-white placeholder:text-alabaster-ash transition-colors focus:border-amber-gold focus:outline-none";
 
   return (
     <div
-      className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 bg-stealth-black/85 backdrop-blur-md"
+      className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 bg-obsidian/85 backdrop-blur-md"
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-xl border border-tactical-red/60 bg-industrial-panel p-6 sm:p-8 shadow-tactical max-h-[92vh] overflow-y-auto"
+        className="relative w-full max-w-xl border border-amber-gold/60 bg-harbor-navy p-6 sm:p-8 shadow-gold max-h-[92vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}
         <button
           type="button"
           onClick={onClose}
-          className="absolute top-4 right-4 grid h-8 w-8 place-items-center text-industrial-ash transition-colors hover:text-white hover:bg-white/5"
+          className="absolute top-4 right-4 grid h-8 w-8 place-items-center text-alabaster-ash transition-colors hover:text-white hover:bg-white/5"
           aria-label="Close modal"
         >
           <X size={18} />
@@ -99,34 +99,34 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
 
         {submitted ? (
           <div className="py-6 text-center">
-            <div className="mx-auto mb-4 grid h-14 w-14 place-items-center border border-tactical-red bg-tactical-redDim text-tactical-red shadow-tactical">
+            <div className="mx-auto mb-4 grid h-14 w-14 place-items-center border border-amber-gold bg-amber-dim text-amber-gold shadow-gold">
               <CheckCircle2 size={28} />
             </div>
-            <p className="font-mono text-xs uppercase tracking-tactical text-tactical-red">
+            <p className="font-mono text-xs uppercase tracking-tactical text-amber-gold">
               DOSSIER REQUISITION LOGGED
             </p>
             <h3 className="mt-2 font-display text-2xl font-bold text-white">
               Uplink Established
             </h3>
-            <p className="mt-3 text-sm text-industrial-silver leading-relaxed max-w-md mx-auto">
+            <p className="mt-3 text-sm text-alabaster-muted leading-relaxed max-w-md mx-auto">
               Your parameters have been transmitted directly to Seshank Chinnapotula.
               I will audit your ICP and deliver your custom 10-account Google Sheet within 48 hours.
             </p>
 
-            <div className="mt-6 border-t border-industrial-line pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <div className="mt-6 border-t border-harbor-line pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
               <a
                 href="mailto:seshank@seshankailabs.com"
-                className="font-mono text-xs text-industrial-ash hover:text-tactical-red transition-colors inline-flex items-center gap-1.5"
+                className="font-mono text-xs text-alabaster-ash hover:text-amber-gold transition-colors inline-flex items-center gap-1.5"
               >
                 <Mail size={13} />
                 seshank@seshankailabs.com
               </a>
-              <span className="text-industrial-line hidden sm:inline">·</span>
+              <span className="text-harbor-line hidden sm:inline">·</span>
               <a
                 href="https://linkedin.com/in/seshankch"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-mono text-xs text-industrial-ash hover:text-white transition-colors inline-flex items-center gap-1.5"
+                className="font-mono text-xs text-alabaster-ash hover:text-white transition-colors inline-flex items-center gap-1.5"
               >
                 LinkedIn: /in/seshankch
                 <ArrowUpRight size={13} />
@@ -136,16 +136,16 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
             <button
               type="button"
               onClick={onClose}
-              className="mt-6 border border-industrial-line px-6 py-2.5 font-mono text-xs uppercase tracking-tactical text-white hover:border-tactical-red hover:text-tactical-red transition-colors"
+              className="mt-6 border border-harbor-line px-6 py-2.5 font-mono text-xs uppercase tracking-tactical text-white hover:border-amber-gold hover:text-amber-gold transition-colors"
             >
               Close Window
             </button>
           </div>
         ) : (
           <div>
-            <div className="flex items-center gap-2 border-b border-industrial-line pb-3">
-              <Crosshair size={14} className="text-tactical-red" />
-              <span className="font-mono text-[11px] uppercase tracking-tactical text-tactical-red font-bold">
+            <div className="flex items-center gap-2 border-b border-harbor-line pb-3">
+              <Crosshair size={14} className="text-amber-gold" />
+              <span className="font-mono text-[11px] uppercase tracking-tactical text-amber-gold font-bold">
                 B2B SNIPER LEAD INTELLIGENCE · FORMSPREE UPLINK
               </span>
             </div>
@@ -153,7 +153,7 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
             <h3 className="mt-3 font-display text-xl sm:text-2xl font-bold text-white">
               Request Your 10-Lead Sniper Dossier
             </h3>
-            <p className="mt-1 text-xs text-industrial-silver leading-relaxed">
+            <p className="mt-1 text-xs text-alabaster-muted leading-relaxed">
               Browser-verified inboxes (&lt;2% bounce guarantee), live &lt;30-day buying signals, and custom 4-touch sequences. Zero upfront cost.
             </p>
 
@@ -161,7 +161,7 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
               {/* Name & Email Row */}
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="grid gap-1.5">
-                  <span className="font-mono text-[11px] uppercase tracking-tactical text-industrial-ash">
+                  <span className="font-mono text-[11px] uppercase tracking-tactical text-alabaster-ash">
                     Your Name *
                   </span>
                   <input
@@ -174,7 +174,7 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
                 </label>
 
                 <label className="grid gap-1.5">
-                  <span className="font-mono text-[11px] uppercase tracking-tactical text-industrial-ash">
+                  <span className="font-mono text-[11px] uppercase tracking-tactical text-alabaster-ash">
                     Work Email *
                   </span>
                   <input
@@ -190,7 +190,7 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
 
               {/* Company / Domain */}
               <label className="grid gap-1.5">
-                <span className="font-mono text-[11px] uppercase tracking-tactical text-industrial-ash">
+                <span className="font-mono text-[11px] uppercase tracking-tactical text-alabaster-ash">
                   Company Name &amp; Domain *
                 </span>
                 <input
@@ -204,7 +204,7 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
 
               {/* Engagement Model Choice */}
               <label className="grid gap-1.5">
-                <span className="font-mono text-[11px] uppercase tracking-tactical text-industrial-ash">
+                <span className="font-mono text-[11px] uppercase tracking-tactical text-alabaster-ash">
                   Engagement Model
                 </span>
                 <select
@@ -229,7 +229,7 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
 
               {/* Target ICP Requirements */}
               <label className="grid gap-1.5">
-                <span className="font-mono text-[11px] uppercase tracking-tactical text-industrial-ash">
+                <span className="font-mono text-[11px] uppercase tracking-tactical text-alabaster-ash">
                   Target ICP &amp; Tech Stack Triggers
                 </span>
                 <textarea
@@ -242,13 +242,13 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
               </label>
 
               {errorMsg && (
-                <p className="font-mono text-xs text-tactical-red">{errorMsg}</p>
+                <p className="font-mono text-xs text-amber-gold">{errorMsg}</p>
               )}
 
               {/* Guarantee Strip */}
-              <div className="flex items-center gap-2 border border-industrial-line bg-stealth-deep px-3 py-2">
-                <ShieldCheck size={14} className="text-tactical-red shrink-0" />
-                <span className="font-mono text-[11px] text-industrial-silver">
+              <div className="flex items-center gap-2 border border-harbor-line bg-obsidian-deep px-3 py-2">
+                <ShieldCheck size={14} className="text-amber-gold shrink-0" />
+                <span className="font-mono text-[11px] text-alabaster-muted">
                   Strict &lt;2% hard bounce ceiling with 1-for-1 free replacement guarantee.
                 </span>
               </div>
@@ -257,7 +257,7 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
               <button
                 type="submit"
                 disabled={sending || !formData.name || !formData.email}
-                className="focus-ring mt-2 inline-flex items-center justify-center gap-2 w-full border border-tactical-red bg-tactical-red py-3.5 px-4 font-mono text-xs uppercase tracking-tactical text-stealth-black font-bold shadow-tactical hover:bg-transparent hover:text-tactical-red transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+                className="focus-ring mt-2 inline-flex items-center justify-center gap-2 w-full border border-amber-gold bg-amber-gold py-3.5 px-4 font-mono text-xs uppercase tracking-tactical text-obsidian font-bold shadow-gold hover:bg-transparent hover:text-amber-gold transition-all disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {sending ? "TRANSMITTING TO SESHANK LABS..." : "TRANSMIT DOSSIER REQUISITION"}
                 <Send size={14} />

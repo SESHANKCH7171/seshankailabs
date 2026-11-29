@@ -13,18 +13,18 @@ export default function OutboundPage() {
   return (
     <div className="relative z-10 pt-20">
       {/* Route header indicator */}
-      <div className="border-b border-industrial-line bg-stealth-deep/90 py-3">
+      <div className="border-b border-harbor-line bg-obsidian-deep/90 py-3">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 sm:px-8 lg:px-10">
           <div className="flex items-center gap-3">
             <Link
               to="/"
-              className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-tactical text-industrial-ash hover:text-tactical-red transition-colors"
+              className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-tactical text-alabaster-ash hover:text-amber-gold transition-colors"
             >
               <ArrowLeft size={13} />
               Return to Labs Home
             </Link>
-            <span className="text-industrial-line">/</span>
-            <span className="font-mono text-xs uppercase tracking-tactical text-tactical-red">
+            <span className="text-harbor-line">/</span>
+            <span className="font-mono text-xs uppercase tracking-tactical text-amber-gold">
               Outbound Intelligence Portal
             </span>
           </div>
@@ -32,7 +32,7 @@ export default function OutboundPage() {
           <button
             type="button"
             onClick={() => openSniperModal("Free 10-Account Sniper Dossier ($0)")}
-            className="hidden sm:inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-tactical text-white hover:text-tactical-red transition-colors"
+            className="hidden sm:inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-tactical text-white hover:text-amber-gold transition-colors"
           >
             Claim 10 Free Accounts &rarr;
           </button>
@@ -43,7 +43,7 @@ export default function OutboundPage() {
       <LeadIntelligence />
 
       {/* Contact Form for direct outbound inquiry */}
-      <div className="border-t border-industrial-line">
+      <div className="border-t border-harbor-line">
         <Contact />
       </div>
     </div>

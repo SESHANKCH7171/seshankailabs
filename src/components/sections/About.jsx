@@ -1,84 +1,61 @@
+import { Link } from "react-router-dom";
+import { ArrowUpRight } from "lucide-react";
+
 export default function About() {
   return (
     <section
       id="about"
-      className="relative z-10 mx-auto grid min-h-screen max-w-6xl content-center gap-12 px-5 py-28 sm:px-8 lg:grid-cols-[1fr_minmax(320px,0.6fr)] lg:gap-20 lg:px-10 scroll-mt-28"
+      className="relative z-10 mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:px-10 scroll-mt-24"
     >
-      {/* Left column — text */}
-      <div>
-        <p className="font-mono text-xs uppercase tracking-tactical text-tactical-red">
-          THE ARCHITECTURAL MOAT &amp; FOUNDER AUTHORITY
-        </p>
-        <h2 className="mt-5 max-w-2xl font-display text-3xl font-semibold leading-tight text-white sm:text-5xl">
-          In production AI &amp; deep-tech GTM, execution precision is the moat.
-        </h2>
-
-        <div className="mt-8 max-w-2xl space-y-6 text-base leading-8 text-industrial-silver">
-          <p>
-            Whether scaling go-to-market pipelines or shipping production AI, high-tech startups
-            face the same critical failure mode: superficial wrappers. Static lead scrapers burn target
-            accounts with generic AI spam, while naive prompt wrappers collapse under enterprise latency and schema drift.
+      <div className="grid gap-12 rounded-sm border border-harbor-line bg-harbor-navy/70 p-8 sm:p-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+        {/* Left column */}
+        <div>
+          <p className="eyebrow">FOUNDER &amp; STUDIO AUTHORITY</p>
+          <h2 className="mt-4 font-display text-3xl font-bold leading-tight text-alabaster sm:text-4xl">
+            Engineered for Precision. Built for Executive Velocity.
+          </h2>
+          <p className="mt-5 text-base leading-8 text-alabaster-muted">
+            Most agencies sell bloated retainers and generic templates; most AI shops ship fragile prompt wrappers.
+            Seshank AI Labs combines IIT Madras systems engineering with high-converting B2B execution—delivering
+            pipeline intelligence, 48-hour executive websites, and deterministic AI employees under one roof.
           </p>
-          <p>
-            Seshank AI Labs operates at the intersection of two synergistic engineering pillars:
-          </p>
-          <ul className="space-y-3 font-mono text-xs leading-relaxed text-industrial-silver border-l-2 border-tactical-red/60 pl-4 py-1">
-            <li>
-              <span className="text-white font-semibold">01. B2B Sniper Lead Intelligence:</span> Browser-verified
-              buyer dossiers backed by live &lt;30-day ATS signals, tool gap audits, and &lt;65-word peer-to-peer sequences with a &lt;2% bounce guarantee.
-            </li>
-            <li>
-              <span className="text-white font-semibold">02. Production Agentic AI Backends:</span> Deterministic
-              cyclic state machines (LangGraph), asynchronous streaming microservices (FastAPI), Redis semantic caching, and NeMo Guardrails that never fail silently.
-            </li>
-          </ul>
+          <div className="mt-6 flex flex-wrap items-center gap-4">
+            <Link
+              to="/engineering"
+              className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-tactical text-amber-gold hover:text-amber-light"
+            >
+              Explore Engineering Architecture &amp; 6 Field Reports
+              <ArrowUpRight size={14} />
+            </Link>
+          </div>
         </div>
 
-        {/* Credential panel */}
-        <div className="mt-10 max-w-md border border-industrial-line bg-industrial-panel p-6">
-          <div className="space-y-2 font-mono text-sm">
-            <div className="flex gap-4">
-              <span className="w-28 shrink-0 uppercase tracking-tactical text-industrial-ash">
-                Founder
-              </span>
-              <span className="text-white">Seshank Chinnapotula</span>
+        {/* Right column — Credential card */}
+        <div className="rounded-sm border border-harbor-line bg-obsidian p-6">
+          <div className="space-y-3 font-mono text-xs sm:text-sm">
+            <div className="flex justify-between gap-4 border-b border-harbor-line/60 pb-2.5">
+              <span className="uppercase tracking-tactical text-alabaster-ash">Founder</span>
+              <span className="text-alabaster font-semibold">Seshank Chinnapotula</span>
             </div>
-            <div className="flex gap-4">
-              <span className="w-28 shrink-0 uppercase tracking-tactical text-industrial-ash">
-                Background
-              </span>
-              <span className="text-white">M.Tech — IIT Madras</span>
+            <div className="flex justify-between gap-4 border-b border-harbor-line/60 pb-2.5">
+              <span className="uppercase tracking-tactical text-alabaster-ash">Education</span>
+              <span className="text-alabaster">M.Tech — IIT Madras</span>
             </div>
-            <div className="flex gap-4">
-              <span className="w-28 shrink-0 uppercase tracking-tactical text-industrial-ash">
-                Dual Focus
-              </span>
-              <span className="text-white">
-                B2B Lead Intelligence &amp; AI Systems
-              </span>
+            <div className="flex justify-between gap-4 border-b border-harbor-line/60 pb-2.5">
+              <span className="uppercase tracking-tactical text-alabaster-ash">Core Pillars</span>
+              <span className="text-amber-gold text-right">Lead Intel · Sites · AI Employees</span>
             </div>
-            <div className="flex gap-4">
-              <span className="w-28 shrink-0 uppercase tracking-tactical text-industrial-ash">
-                Tech Stack
-              </span>
-              <span className="text-tactical-red">
-                LangGraph · FastAPI · Redis · NeMo · LiveKit
-              </span>
+            <div className="flex justify-between gap-4 border-b border-harbor-line/60 pb-2.5">
+              <span className="uppercase tracking-tactical text-alabaster-ash">AI Stack</span>
+              <span className="text-teal-signal text-right">LangGraph · FastAPI · LiveKit · NeMo</span>
             </div>
-            <div className="flex gap-4">
-              <span className="w-28 shrink-0 uppercase tracking-tactical text-industrial-ash">
-                GTM Moat
-              </span>
-              <span className="text-ember-glow">
-                &lt;2% Bounce Guarantee · &lt;30-Day Signals
-              </span>
+            <div className="flex justify-between gap-4">
+              <span className="uppercase tracking-tactical text-alabaster-ash">Regions</span>
+              <span className="text-alabaster">GCC · UK · US Corridor</span>
             </div>
           </div>
         </div>
       </div>
-
-      {/* Right column — airframe animates here on desktop */}
-      <div className="hidden lg:block" aria-hidden="true" />
     </section>
   );
 }

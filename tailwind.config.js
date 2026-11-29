@@ -6,40 +6,41 @@ export default {
   theme: {
     extend: {
       colors: {
-        stealth: {
-          black: "#0A0A0A",
-          deep: "#060606",
+        obsidian: {
+          DEFAULT: "#0B0F17",
+          deep: "#070A10",
         },
-        tactical: {
-          red: "#FF1A1A",
-          redDim: "rgba(255, 26, 26, 0.12)",
-          redMid: "rgba(255, 26, 26, 0.35)",
+        harbor: {
+          navy: "#0E1726",
+          card: "#121C2D",
+          glass: "rgba(14, 23, 38, 0.84)",
+          line: "#1E293B",
         },
-        ember: {
-          glow: "#FF4444",
-          glowDim: "rgba(255, 68, 68, 0.14)",
+        alabaster: {
+          DEFAULT: "#F8F7F4",
+          muted: "#CBD5E1",
+          ash: "#94A3B8",
         },
-        industrial: {
-          silver: "#B0B0B0",
-          ash: "#7A7A7A",
-          panel: "#111111",
-          panelGlass: "rgba(17, 17, 17, 0.78)",
-          panelDeep: "#080808",
-          line: "#1E1E1E",
+        amber: {
+          gold: "#C88A2E",
+          light: "#E0A64B",
+          dim: "rgba(200, 138, 46, 0.12)",
+          mid: "rgba(200, 138, 46, 0.35)",
+        },
+        teal: {
+          signal: "#2DD4BF",
+          dim: "rgba(45, 212, 191, 0.10)",
+          mid: "rgba(45, 212, 191, 0.30)",
         },
       },
       fontFamily: {
-        display: ["Orbitron", ...defaultTheme.fontFamily.sans],
+        display: ["Plus Jakarta Sans", "Inter", ...defaultTheme.fontFamily.sans],
         sans: ["Inter", ...defaultTheme.fontFamily.sans],
         mono: ["JetBrains Mono", "IBM Plex Mono", ...defaultTheme.fontFamily.mono],
       },
       boxShadow: {
-        tactical: "0 0 24px rgba(255, 26, 26, 0.3)",
-        ember: "0 0 32px rgba(255, 68, 68, 0.2)",
-      },
-      backgroundImage: {
-        "scan-grid":
-          "linear-gradient(rgba(255,26,26,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,26,26,0.025) 1px, transparent 1px)",
+        gold: "0 0 28px rgba(200, 138, 46, 0.18)",
+        luxury: "0 20px 50px rgba(0, 0, 0, 0.45)",
       },
       letterSpacing: {
         tactical: "0.08em",
