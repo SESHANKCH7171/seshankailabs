@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import {
-  Mic,
   LayoutDashboard,
   Cpu,
   Layers,
@@ -10,10 +9,7 @@ import {
   DollarSign,
   ArrowDown,
   Database,
-  Volume2,
-  Sparkles,
   Radio,
-  Clock,
   Zap,
 } from "lucide-react";
 

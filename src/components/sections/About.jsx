@@ -46,8 +46,8 @@ export default function About() {
               <span className="text-amber-gold text-right">Lead Intel · Sites · AI Employees</span>
             </div>
             <div className="flex justify-between gap-4 border-b border-harbor-line/60 pb-2.5">
-              <span className="uppercase tracking-tactical text-alabaster-ash">AI Stack</span>
-              <span className="text-teal-signal text-right">LangGraph · FastAPI · LiveKit · NeMo</span>
+              <span className="uppercase tracking-tactical text-alabaster-ash">Channels</span>
+              <span className="text-teal-signal text-right">Websites · Outbound · WhatsApp &amp; CRM</span>
             </div>
             <div className="flex justify-between gap-4">
               <span className="uppercase tracking-tactical text-alabaster-ash">Regions</span>

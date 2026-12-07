@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { ArrowUpRight, ArrowDown, ShieldCheck, Globe, Cpu, Crosshair } from "lucide-react";
 import { gsap } from "gsap";
-import { openSniperModal } from "../SniperDossierModal.jsx";
+import { openSniperModal } from "../../utils/sniperModal.js";
 
 export default function Home() {
   const sectionRef = useRef(null);
@@ -40,7 +40,7 @@ export default function Home() {
         </span>
         <span className="inline-flex items-center gap-1.5 rounded-sm border border-harbor-line bg-harbor-navy px-3 py-1 font-mono text-[11px] uppercase tracking-tactical text-alabaster-muted">
           <Globe size={12} className="text-amber-light" />
-          02 · EXECUTIVE FOUNDER SITES
+          02 · EXECUTIVE SITES + AI CHATBOT
         </span>
         <span className="inline-flex items-center gap-1.5 rounded-sm border border-harbor-line bg-harbor-navy px-3 py-1 font-mono text-[11px] uppercase tracking-tactical text-alabaster-muted">
           <Cpu size={12} className="text-teal-signal" />
@@ -63,8 +63,8 @@ export default function Home() {
         data-hero-animate
         className="mt-7 max-w-2xl text-lg leading-8 text-alabaster-muted"
       >
-        Built by Seshank Chinnapotula (M.Tech IIT Madras): browser-verified buyer dossiers that fill your pipeline,
-        48-hour executive websites that convert inbound authority, and sub-200ms AI employees that run operations around the clock.
+        Built by Seshank Chinnapotula (M.Tech IIT Madras): browser-verified B2B buyer dossiers that fill your pipeline,
+        48-hour executive websites with a Custom AI Chatbot included, and 24/7 Custom AI Employees across WhatsApp, Email, and CRM.
       </p>
 
       {/* Proof Strip */}
@@ -78,11 +78,11 @@ export default function Home() {
         </div>
         <div className="inline-flex items-center gap-2 rounded-sm border border-harbor-line bg-harbor-navy/80 px-3 py-1.5 font-mono text-xs text-alabaster-muted">
           <span className="h-1.5 w-1.5 rounded-full bg-teal-signal" />
-          <span>48-Hour Executive Site Delivery</span>
+          <span>48-Hour Executive Site + AI Chatbot</span>
         </div>
         <div className="inline-flex items-center gap-2 rounded-sm border border-harbor-line bg-harbor-navy/80 px-3 py-1.5 font-mono text-xs text-alabaster-muted">
-          <span className="font-bold text-amber-gold">Sub-200ms</span>
-          <span>Production AI Employees</span>
+          <span className="font-bold text-amber-gold">24/7</span>
+          <span>Custom AI Employees (WhatsApp · Email · CRM)</span>
         </div>
         <div className="inline-flex items-center gap-2 rounded-sm border border-harbor-line bg-harbor-navy/80 px-3 py-1.5 font-mono text-xs text-alabaster-muted">
           <span className="font-bold text-teal-signal">$0</span>

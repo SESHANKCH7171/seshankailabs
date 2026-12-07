@@ -352,7 +352,7 @@ def analyze_behavior(state: GraphState) -> Dict:
     ])
     
     prompt = ChatPromptTemplate.from_messages([
-        ("system", "You are an executive behavioral analyst. Analyze the user\'s recent clickstream and summarize their core technical interests in 2 concise sentences."),
+        ("system", "You are an executive behavioral analyst. Analyze the user's recent clickstream and summarize their core technical interests in 2 concise sentences."),
         ("user", "User Events:\n{events}")
     ])
     chain = prompt | llm
@@ -385,7 +385,7 @@ reco_agent = workflow.compile()
 
 ### Measured Production Telemetry & Benchmarks
 
-We measured the performance profile of SmartReco\'s proactive architecture against traditional synchronous chatbot architectures:
+We measured the performance profile of SmartReco's proactive architecture against traditional synchronous chatbot architectures:
 
 | Architectural Metric | Naive Reactive Chatbot | SmartReco Proactive Pipeline | Performance Significance |
 | :--- | :--- | :--- | :--- |
@@ -432,7 +432,7 @@ A frequent flaw in RAG-backed applications is **catalog drift**: an administrato
 
 SmartReco enforces a **synchronous dual-write transaction**:
 1. The structured record is persisted in SQLite via SQLModel within an atomic transaction.
-2. In the same execution lifecycle, ChromaDB\'s vector collection is queried and updated via upsert.
+2. In the same execution lifecycle, ChromaDB's vector collection is queried and updated via upsert.
 3. If the vector embedder fails, the relational transaction rolls back, guaranteeing zero discrepancy between relational truth and vector semantic retrieval.
 
 ---
@@ -580,7 +580,7 @@ The platform was evaluated against a golden benchmark dataset containing 15 comp
 
 ### Programmable Colang Guardrail Logic
 
-Instead of relying on fragile prompt instructions like *"please don\'t give away secrets"*, NeMo uses **Colang flow contracts**. When a user attempts an evasion or exfiltration prompt, Colang matches the intent semantically and routes directly to a predefined refusal state:
+Instead of relying on fragile prompt instructions like *"please don't give away secrets"*, NeMo uses **Colang flow contracts**. When a user attempts an evasion or exfiltration prompt, Colang matches the intent semantically and routes directly to a predefined refusal state:
 
 \`\`\`colang
 define user ask secret keys
@@ -654,16 +654,16 @@ The complete source code, NeMo Colang rules, LangGraph agent, Streamlit evaluati
     content: `
 ### The Vendor Lock-In of Agentic Terminal Tools
 
-Anthropic\'s \`@anthropic-ai/claude-code\` is arguably one of the most capable agentic software engineering CLIs created: it searches repositories, navigates git history, writes multi-file edits, and executes bash tests autonomously.
+Anthropic's \`@anthropic-ai/claude-code\` is arguably one of the most capable agentic software engineering CLIs created: it searches repositories, navigates git history, writes multi-file edits, and executes bash tests autonomously.
 
-However, Claude Code has a critical structural constraint: **it is hardcoded to Anthropic\'s proprietary API endpoints and billing**.
+However, Claude Code has a critical structural constraint: **it is hardcoded to Anthropic's proprietary API endpoints and billing**.
 
 This creates severe commercial bottlenecks:
 1. **Unusable Cloud Credits:** Enterprises with substantial Google Cloud Platform commit credits or Azure funds cannot use them to power developer tools.
 2. **Data Residency & Compliance:** Regulated organizations with enterprise Google Cloud Vertex AI agreements (guaranteeing zero data retention and strict regional residency) cannot route source code through third-party Anthropic endpoints.
-3. **Model Flexibility:** Developers are locked out of utilizing the massive 1-million-token context window of Gemini 2.5 Pro or OpenAI\'s latest reasoning models within the CLI.
+3. **Model Flexibility:** Developers are locked out of utilizing the massive 1-million-token context window of Gemini 2.5 Pro or OpenAI's latest reasoning models within the CLI.
 
-To break this vendor lock-in, we built **Universal LLM Terminal Bridge**: a high-speed transparent proxy that intercepts Claude Code\'s Anthropic Messages API calls, translates them into LiteLLM protocols, and executes them against Google Cloud Vertex AI, Google AI Studio, or OpenAI.
+To break this vendor lock-in, we built **Universal LLM Terminal Bridge**: a high-speed transparent proxy that intercepts Claude Code's Anthropic Messages API calls, translates them into LiteLLM protocols, and executes them against Google Cloud Vertex AI, Google AI Studio, or OpenAI.
 
 ---
 
@@ -857,8 +857,8 @@ The architecture routes 90%+ of clean passes and fatal rejections through a **Fa
 │                           ▼                            │
 │   ┌────────────────────────────────────────────────┐   │
 │   │ node_deterministic_rules                       │   │
-│   │ - UAE FTA 15-Digit TRN Regex (^100\d{11}3$)    │   │
-│   │ - KSA SAMA ZATCA TRN Regex (^3\d{13}3$)        │   │
+│   │ - UAE FTA 15-Digit TRN Regex (^100\\d{11}3$)   │   │
+│   │ - KSA SAMA ZATCA TRN Regex (^3\\d{13}3$)       │   │
 │   │ - 5% / 15% VAT Reconciliation (±0.05 AED Tol)  │   │
 │   │ - Policy Cap & Cost Center Mapping             │   │
 │   │ - SHA-256 Deduplication & Velocity Windowing   │   │
@@ -955,9 +955,9 @@ We benchmarked the engine under high concurrency against real enterprise corpora
 ### Statutory UAE FTA & Saudi SAMA / ZATCA Engines
 
 Financial institutions operating in the GCC must comply with strict statutory tax frameworks:
-1. **UAE 15-Digit TRN:** Validates syntax under UAE Federal Decree-Law No. (8); strictly matches \`^100\d{11}3$\`.
-2. **KSA 15-Digit ZATCA TRN:** Validates syntax matching \`^3\d{13}3$\`.
-3. **VAT Arithmetic Reconciliation:** Reconciles declared subtotal, tax amount, and total with $\pm 0.05\text{ AED}$ permissible rounding tolerance.
+1. **UAE 15-Digit TRN:** Validates syntax under UAE Federal Decree-Law No. (8); strictly matches \`^100\\d{11}3$\`.
+2. **KSA 15-Digit ZATCA TRN:** Validates syntax matching \`^3\\d{13}3$\`.
+3. **VAT Arithmetic Reconciliation:** Reconciles declared subtotal, tax amount, and total with $\\pm 0.05$ AED permissible rounding tolerance.
 4. **B2B Input Tax Credit Eligibility:** Automatically verifies whether supplier and customer TRNs qualify for corporate VAT reclaim.
 
 \`\`\`python
@@ -966,7 +966,7 @@ import re
 def validate_trn_and_vat(tx: dict) -> tuple[bool, str | None]:
     # UAE TRN Checksum (starts with 100, ends with 3, 15 digits)
     if tx["country"] == "ARE":
-        if not re.match(r"^100\d{11}3$", tx["supplier_trn"]):
+        if not re.match(r"^100\\d{11}3$", tx["supplier_trn"]):
             return False, "INVALID_UAE_TRN: Must be 15 digits starting 100 and ending with 3"
         expected_vat = round(tx["subtotal"] * 0.05, 2)
         if abs(expected_vat - tx["tax_amount"]) > 0.05:

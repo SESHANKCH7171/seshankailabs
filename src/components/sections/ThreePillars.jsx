@@ -1,6 +1,6 @@
 import { ArrowUpRight, Crosshair, Globe, Cpu, CheckCircle2, Clock } from "lucide-react";
 import { Link } from "react-router-dom";
-import { openSniperModal } from "../SniperDossierModal.jsx";
+import { openSniperModal } from "../../utils/sniperModal.js";
 
 export default function ThreePillars() {
   return (
@@ -77,7 +77,7 @@ export default function ThreePillars() {
           </div>
         </article>
 
-        {/* PILLAR 2: Executive Founder Websites (with Live Visual Preview Card + 48h Delivery) */}
+        {/* PILLAR 2: Executive Founder Websites + Custom AI Chatbot */}
         <article className="group flex flex-col justify-between rounded-sm border border-amber-gold/40 bg-harbor-card p-7 shadow-gold transition-all duration-300 hover:border-amber-gold">
           <div>
             <div className="flex items-center justify-between">
@@ -87,16 +87,16 @@ export default function ThreePillars() {
               </span>
               <span className="inline-flex items-center gap-1 rounded-sm border border-amber-mid bg-amber-dim px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-tactical text-amber-light">
                 <Clock size={10} />
-                48-HOUR DELIVERY
+                48-HOUR PREVIEW
               </span>
             </div>
 
             <h3 className="mt-5 font-display text-2xl font-bold text-alabaster">
-              Executive Founder Websites
+              Executive Founder Websites + AI Chatbot
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-alabaster-muted">
-              Bespoke, dark-luxury positioning sites for B2B founders, advisory partners, and boutique firms—engineered
-              to turn cold outbound clicks into booked calls.
+              Bespoke, dark-luxury positioning sites for B2B founders and advisory partners—with a{" "}
+              <span className="text-alabaster font-medium">Custom AI Chatbot trained on your profile, offers, and booking links included</span>.
             </p>
 
             {/* Live Visual Preview Mini-Mockup */}
@@ -108,16 +108,16 @@ export default function ThreePillars() {
                   <span className="h-2 w-2 rounded-full bg-harbor-line" />
                 </div>
                 <span className="font-mono text-[9px] uppercase tracking-tactical text-alabaster-ash">
-                  LIVE PROTOTYPE · EXECUTIVE EDITION
+                  LIVE PROTOTYPE · CHATBOT INCLUDED
                 </span>
               </div>
               <div className="mt-3 space-y-2">
                 <div className="flex items-center justify-between">
                   <span className="font-display text-xs font-semibold text-alabaster">
-                    Dan Dawes · Executive Advisory
+                    Executive Site + AI Concierge
                   </span>
                   <span className="rounded-sm bg-amber-dim px-1.5 py-0.5 font-mono text-[9px] text-amber-gold">
-                    SHIPPED IN 48H
+                    48H PREVIEW
                   </span>
                 </div>
                 <div className="h-1.5 w-3/4 rounded-full bg-harbor-navy" />
@@ -141,11 +141,15 @@ export default function ThreePillars() {
             <ul className="mt-5 space-y-2 text-xs text-alabaster-muted">
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-amber-gold" />
-                <span>Custom executive copywriting + conversion architecture</span>
+                <span>Custom AI Chatbot trained on your offers &amp; calendar included</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-amber-gold" />
-                <span>Live interactive prototype in 48 hours, zero agency bloat</span>
+                <span>Optional bilingual (English &amp; Arabic) + 48-hour live preview</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-amber-gold" />
+                <span>Starting at $750 · 48-Hour Preview</span>
               </li>
             </ul>
           </div>
@@ -158,6 +162,9 @@ export default function ThreePillars() {
               Book 48-Hour Site Build
               <ArrowUpRight size={14} />
             </a>
+            <span className="font-mono text-[11px] uppercase tracking-tactical text-alabaster-ash">
+              From $750
+            </span>
           </div>
         </article>
 
@@ -170,7 +177,7 @@ export default function ThreePillars() {
                 PILLAR 03
               </span>
               <span className="rounded-sm border border-amber-mid bg-amber-dim px-2 py-0.5 font-mono text-[10px] uppercase tracking-tactical text-amber-light">
-                SUB-200MS SLA
+                CUSTOM SCOPE
               </span>
             </div>
 
@@ -178,22 +185,22 @@ export default function ThreePillars() {
               Custom AI Employees
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-alabaster-muted">
-              Deterministic voice copilots, autonomous research &amp; underwriting agents, and zero-trust
-              enterprise RAG workflows built with LangGraph, FastAPI, and NeMo Guardrails.
+              Dedicated AI SDRs and operational concierges built around your real job descriptions and
+              workflows — not generic SaaS wrappers.
             </p>
 
             <ul className="mt-6 space-y-2.5 border-t border-harbor-line pt-5 text-xs text-alabaster-muted">
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-amber-gold" />
-                <span>891ms WebRTC Voice Copilots (Arabic &amp; English)</span>
+                <span>Connected across WhatsApp, Email, and CRM with human-in-the-loop approval</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-amber-gold" />
-                <span>Strict Pydantic v2 schemas + PyRIT security hardening</span>
+                <span>Custom-built from your team&apos;s actual SOPs and daily workflows</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-amber-gold" />
-                <span>GCC / UK compliance-ready (UAE FTA, SAMA, CBUAE)</span>
+                <span>Deployed for B2B operators across the US, UK, UAE, and KSA</span>
               </li>
             </ul>
           </div>
@@ -203,7 +210,7 @@ export default function ThreePillars() {
               to="/engineering"
               className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-tactical text-amber-gold hover:text-amber-light"
             >
-              Inspect Engineering &amp; Proof
+              Inspect Technical Proof
               <ArrowUpRight size={14} />
             </Link>
           </div>

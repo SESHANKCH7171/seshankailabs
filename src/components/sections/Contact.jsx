@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Send, Mail, Crosshair, Globe, Cpu } from "lucide-react";
+import { Send, Mail, Crosshair, Globe, Cpu, Calendar, MessageCircle } from "lucide-react";
+import siteKnowledge from "../../../site_knowledge.json";
 
 const INTENT_PILLS = [
   {
@@ -12,25 +13,24 @@ const INTENT_PILLS = [
   {
     id: "Executive Founder Website",
     label: "Executive Founder Website",
-    subtitle: "48-hour luxury executive site build",
+    subtitle: "48-hour executive site + custom AI chatbot",
     icon: Globe,
-    bottleneckValue: "Executive Founder Website — 48-Hour Delivery",
+    bottleneckValue: "Executive Founder Website + Custom AI Chatbot",
   },
   {
     id: "Custom AI Employee",
     label: "Custom AI Employee",
-    subtitle: "Voice, workflow & RAG agents",
+    subtitle: "AI SDRs, WhatsApp, Email & CRM workflows",
     icon: Cpu,
-    bottleneckValue: "Custom AI Employee — Voice / Workflow / RAG Agent",
+    bottleneckValue: "Custom AI Employee — AI SDR / WhatsApp / CRM",
   },
 ];
 
 const BOTTLENECK_OPTIONS = [
   "B2B Lead Pilot — Claim 10 Free Verified Accounts",
   "B2B Lead Intelligence — Pay-Per-Lead ($30) or 14-Day Sprint ($900)",
-  "Executive Founder Website — 48-Hour Delivery",
-  "Custom AI Employee — Voice / Workflow / RAG Agent",
-  "Production Agentic AI Architecture & Guardrails",
+  "Executive Founder Website + Custom AI Chatbot",
+  "Custom AI Employee — AI SDR / WhatsApp / CRM",
   "Other — Strategic Discussion",
 ];
 
@@ -104,15 +104,35 @@ export default function Contact() {
           Select what you want to build or launch, and I&apos;ll reply directly with concrete next steps—zero sales fluff.
         </p>
 
-        {/* Direct email */}
-        <a
-          href="mailto:seshank@seshankailabs.com"
-          className="mt-4 inline-flex items-center gap-2 font-mono text-sm text-amber-gold transition-colors hover:text-amber-light"
-          aria-label="Email seshank@seshankailabs.com"
-        >
-          <Mail size={15} />
-          Direct: seshank@seshankailabs.com
-        </a>
+        {/* Direct email + Book a Call + WhatsApp */}
+        <div className="mt-4 flex flex-wrap items-center gap-4">
+          <a
+            href={`mailto:${siteKnowledge.contact.email}`}
+            className="inline-flex items-center gap-2 font-mono text-sm text-amber-gold transition-colors hover:text-amber-light"
+            aria-label={`Email ${siteKnowledge.contact.email}`}
+          >
+            <Mail size={15} />
+            Direct: {siteKnowledge.contact.email}
+          </a>
+          <a
+            href={siteKnowledge.contact.bookingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-sm border border-amber-gold/50 bg-amber-dim px-3 py-1.5 font-mono text-xs uppercase tracking-tactical text-amber-gold transition-colors hover:border-amber-gold hover:text-amber-light"
+          >
+            <Calendar size={13} />
+            Book a Call
+          </a>
+          <a
+            href={siteKnowledge.contact.whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-sm border border-teal-mid bg-teal-dim px-3 py-1.5 font-mono text-xs uppercase tracking-tactical text-teal-signal transition-colors hover:border-teal-signal"
+          >
+            <MessageCircle size={13} />
+            WhatsApp
+          </a>
+        </div>
 
         {/* 3 Quick Intent Selector Pills */}
         <div className="mt-8 grid gap-4 sm:grid-cols-3">

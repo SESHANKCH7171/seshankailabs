@@ -9,6 +9,7 @@ import BlogIndexPage from "./pages/BlogIndexPage.jsx";
 import BlogPostPage from "./pages/BlogPostPage.jsx";
 import OutboundPage from "./pages/OutboundPage.jsx";
 import SniperDossierModal from "./components/SniperDossierModal.jsx";
+import ChatWidget from "./components/ChatWidget.jsx";
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -91,6 +92,9 @@ export default function App() {
           onClose={() => setModalOpen(false)}
           initialTier={modalTier}
         />
+
+        {/* Global Hybrid Jev / Gemini 2.5 Flash Chatbot */}
+        <ChatWidget />
       </main>
     </BrowserRouter>
   );

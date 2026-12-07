@@ -1,5 +1,5 @@
 import { useParams, Link } from "react-router-dom";
-import { ArrowLeft, Clock, Calendar, Share2, ArrowUpRight, Terminal, Layers } from "lucide-react";
+import { ArrowLeft, Clock, Calendar, ArrowUpRight, Terminal, Layers } from "lucide-react";
 import { blogPosts } from "../data/blogPosts.js";
 import HotelArchitectureDiagram from "../components/HotelArchitectureDiagram.jsx";
 

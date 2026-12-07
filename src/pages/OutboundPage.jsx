@@ -1,9 +1,9 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { ArrowLeft, ArrowUpRight, Crosshair, ShieldCheck, Mail, Linkedin } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import LeadIntelligence from "../components/sections/LeadIntelligence.jsx";
 import Contact from "../components/sections/Contact.jsx";
-import { openSniperModal } from "../components/SniperDossierModal.jsx";
+import { openSniperModal } from "../utils/sniperModal.js";
 
 export default function OutboundPage() {
   useEffect(() => {

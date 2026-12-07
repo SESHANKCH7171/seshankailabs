@@ -1,12 +1,6 @@
 import { useState, useEffect } from "react";
 import { X, Send, ShieldCheck, CheckCircle2, ArrowUpRight, Crosshair, Mail } from "lucide-react";
 
-export function openSniperModal(tier = "Free 10-Account Sniper Dossier ($0)") {
-  window.dispatchEvent(
-    new CustomEvent("open-sniper-dossier-modal", { detail: { tier } })
-  );
-}
-
 export default function SniperDossierModal({ isOpen, onClose, initialTier = "Free 10-Account Sniper Dossier ($0)" }) {
   const [formData, setFormData] = useState({
     name: "",

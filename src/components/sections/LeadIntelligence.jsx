@@ -16,7 +16,7 @@ import {
   dossierTabFeatures,
   pricingTiers,
 } from "../../data/outbound.js";
-import { openSniperModal } from "../SniperDossierModal.jsx";
+import { openSniperModal } from "../../utils/sniperModal.js";
 
 export default function LeadIntelligence() {
   const [proofView, setProofView] = useState("comparison");

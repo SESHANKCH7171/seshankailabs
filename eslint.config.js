@@ -16,6 +16,11 @@ export default [
       globals: {
         document: "readonly",
         window: "readonly",
+        fetch: "readonly",
+        console: "readonly",
+        IntersectionObserver: "readonly",
+        CustomEvent: "readonly",
+        alert: "readonly",
       },
       parserOptions: {
         ecmaFeatures: {
