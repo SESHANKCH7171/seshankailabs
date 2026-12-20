@@ -1,7 +1,7 @@
 export const sections = [
   { id: "home", label: "Home" },
-  { id: "services", label: "Services" },
-  { id: "lead-intelligence", label: "B2B Lead Intel" },
+  { id: "services", label: "Systems" },
+  { id: "lead-intelligence", label: "Pricing & Proof" },
   { id: "about", label: "About" },
   { id: "contact", label: "Contact" },
 ];

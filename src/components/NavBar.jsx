@@ -135,14 +135,14 @@ export default function NavBar() {
                   onClick={() => handleNavClick("services")}
                   className="px-3 py-2 font-mono text-xs uppercase tracking-tactical text-alabaster-ash transition-colors hover:text-alabaster"
                 >
-                  SERVICES
+                  SYSTEMS
                 </button>
                 <button
                   type="button"
                   onClick={() => handleNavClick("lead-intelligence")}
                   className="px-3 py-2 font-mono text-xs uppercase tracking-tactical text-alabaster-ash transition-colors hover:text-alabaster"
                 >
-                  B2B LEAD INTEL
+                  PRICING &amp; PROOF
                 </button>
               </>
             )}
@@ -221,14 +221,14 @@ export default function NavBar() {
               onClick={() => handleNavClick("services")}
               className="font-mono text-lg uppercase tracking-tactical text-amber-gold font-semibold"
             >
-              3-PILLAR SERVICES
+              CORE AI SYSTEMS
             </button>
             <button
               type="button"
               onClick={() => handleNavClick("lead-intelligence")}
               className="font-mono text-lg uppercase tracking-tactical text-alabaster-ash hover:text-amber-gold"
             >
-              B2B LEAD INTELLIGENCE
+              PRICING &amp; PROOF
             </button>
             <Link
               to="/engineering"

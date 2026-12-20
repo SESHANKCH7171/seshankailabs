@@ -31,7 +31,7 @@ function ScrollToTop() {
 
 export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
-  const [modalTier, setModalTier] = useState("Free 10-Account Sniper Dossier ($0)");
+  const [modalTier, setModalTier] = useState("Request 3-Account Live Signal Walkthrough");
 
   useEffect(() => {
     const handleOpenModal = (e) => {
@@ -75,7 +75,7 @@ export default function App() {
               © 2026 SESHANK AI LABS
             </span>
             <span className="font-mono text-xs tracking-tactical text-alabaster-ash">
-              GROWTH INFRASTRUCTURE · EXECUTIVE SITES · AI EMPLOYEES
+              PERPETUAL AI SDRs · 24/7 BILINGUAL WHATSAPP &amp; CRM AI
             </span>
             <a
               href="mailto:seshank@seshankailabs.com"

@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { X, Send, ShieldCheck, CheckCircle2, ArrowUpRight, Crosshair, Mail } from "lucide-react";
 
-export default function SniperDossierModal({ isOpen, onClose, initialTier = "Free 10-Account Sniper Dossier ($0)" }) {
+export default function SniperDossierModal({ isOpen, onClose, initialTier = "Request 3-Account Live Signal Walkthrough" }) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -104,7 +104,7 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
             </h3>
             <p className="mt-3 text-sm text-alabaster-muted leading-relaxed max-w-md mx-auto">
               Your parameters have been transmitted directly to Seshank Chinnapotula.
-              I will audit your ICP and deliver your custom 10-account Google Sheet within 48 hours.
+              I will prepare your 3-account live signal walkthrough and follow up within 24 hours.
             </p>
 
             <div className="mt-6 border-t border-harbor-line pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -145,10 +145,10 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
             </div>
 
             <h3 className="mt-3 font-display text-xl sm:text-2xl font-bold text-white">
-              Request Your 10-Lead Sniper Dossier
+              Request Your 3-Account Live Signal Demo
             </h3>
             <p className="mt-1 text-xs text-alabaster-muted leading-relaxed">
-              Browser-verified inboxes (&lt;2% bounce guarantee), live &lt;30-day buying signals, and custom 4-touch sequences. Zero upfront cost.
+              Browser-verified inboxes (&lt;2% bounce guarantee), live &lt;30-day buying signals, and a 15-minute live technical walkthrough on your ICP.
             </p>
 
             <form onSubmit={handleSubmit} className="mt-5 space-y-4">
@@ -206,17 +206,17 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Fre
                   value={formData.selectedTier}
                   onChange={handleChange("selectedTier")}
                 >
-                  <option value="Free 10-Account Sniper Dossier ($0)">
-                    Free Proof-of-Value Sample (10 Verified Accounts · $0)
+                  <option value="Request 3-Account Live Signal Walkthrough">
+                    Live Signal Proof (3 Verified Accounts + 15-Min Walkthrough · Complimentary)
                   </option>
-                  <option value="Pay-Per-Qualified-Lead ($30 / Verified Lead)">
-                    Pay-Per-Qualified-Lead ($30 / Verified Lead · Pay Post-Inspection)
+                  <option value="14-Day AI SDR Deployment Sprint ($3K–$4K)">
+                    14-Day Deployment Sprint ($3,000 – $4,000 flat, 50% upfront)
                   </option>
-                  <option value="14-Day Outbound Pipeline Sprint ($900 Fixed)">
-                    14-Day Outbound Pipeline Sprint ($900 Fixed · 30–50 Accounts)
+                  <option value="24/7 Bilingual WhatsApp + CRM AI Employee">
+                    24/7 Bilingual WhatsApp + CRM AI Employee
                   </option>
-                  <option value="Monthly Pipeline Intelligence Engine ($2,500 - $3,397/mo)">
-                    Monthly Pipeline Intelligence Engine (120–150 Accounts/mo)
+                  <option value="Monthly Autonomous Revenue Engine ($3.5K–$5K/mo)">
+                    Autonomous Revenue Retainer ($3,500 – $5,000 / mo)
                   </option>
                 </select>
               </label>

@@ -31,10 +31,10 @@ export default function OutboundPage() {
 
           <button
             type="button"
-            onClick={() => openSniperModal("Free 10-Account Sniper Dossier ($0)")}
+            onClick={() => openSniperModal("Request 3-Account Live Signal Walkthrough")}
             className="hidden sm:inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-tactical text-white hover:text-amber-gold transition-colors"
           >
-            Claim 10 Free Accounts &rarr;
+            Request 3-Account Demo &rarr;
           </button>
         </div>
       </div>

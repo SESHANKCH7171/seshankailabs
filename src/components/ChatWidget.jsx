@@ -12,25 +12,21 @@ import siteKnowledge from "../../site_knowledge.json";
 
 const QUICK_REPLIES = [
   {
-    label: "Executive Sites + Chatbot",
-    faqId: "faq_exec_sites_overview",
-  },
-  {
-    label: "B2B Lead Intelligence & Pricing",
+    label: "Perpetual AI SDR Engine",
     faqId: "faq_lead_intel_pricing",
   },
   {
-    label: "Custom AI Employees",
+    label: "Bilingual WhatsApp + CRM AI",
     faqId: "faq_ai_employees_overview",
   },
   {
-    label: "Book a Call / WhatsApp",
+    label: "Book 15-Min Live Demo",
     faqId: "faq_how_to_book",
   },
 ];
 
 const INITIAL_GREETING =
-  "Ask about our 3 growth systems: B2B Lead Intelligence (<2% bounce guarantee), Executive Founder Websites with a Custom AI Chatbot included (48-hour preview), or Custom AI Employees across WhatsApp, Email & CRM.";
+  "Ask about our Autonomous AI Revenue Employees: Perpetual AI SDR & Live Signal Engine (<2% bounce guarantee) or 24/7 Bilingual Arabic/English WhatsApp & CRM AI Qualifiers for US, UK, UAE & KSA teams.";
 
 const LINK_SPLIT_REGEX =
   /(https?:\/\/[^\s)]+|[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g;
@@ -67,7 +63,7 @@ function findOfflineFaqReply(message) {
     return bestFaq.answer;
   }
 
-  return `Reach Seshank directly to discuss B2B Lead Intelligence, Executive Websites + AI Chatbot, or Custom AI Employees: book a 15-min call at ${siteKnowledge.contact.bookingUrl} or email ${siteKnowledge.contact.email}.`;
+  return `Reach Seshank directly to discuss our Perpetual AI SDR Engine or 24/7 Bilingual WhatsApp & CRM AI Qualifier: book a 15-min live demo at ${siteKnowledge.contact.bookingUrl} or email ${siteKnowledge.contact.email}.`;
 }
 
 function renderFormattedText(text) {
@@ -215,7 +211,7 @@ export default function ChatWidget() {
                   Seshank AI Labs
                 </p>
                 <p className="text-[11px] text-alabaster-muted">
-                  Lead Intel · Exec Sites + Bot · AI Employees
+                  AI SDR Engine · Bilingual WhatsApp &amp; CRM AI
                 </p>
               </div>
             </div>

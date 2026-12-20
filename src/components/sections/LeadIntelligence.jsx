@@ -30,7 +30,7 @@ export default function LeadIntelligence() {
       <div className="border-t border-harbor-line pt-16">
         <div className="inline-flex items-center gap-2 rounded-sm border border-amber-gold/40 bg-amber-dim px-3 py-1 font-mono text-xs uppercase tracking-tactical text-amber-gold">
           <Crosshair size={13} />
-          <span>PILLAR 01 · B2B LEAD INTELLIGENCE</span>
+          <span>SYSTEM 01 · PERPETUAL AI SDR &amp; LIVE SIGNAL ENGINE</span>
         </div>
 
         <h2 className="mt-5 max-w-4xl font-display text-3xl font-bold leading-[1.12] text-alabaster sm:text-5xl">
@@ -39,9 +39,9 @@ export default function LeadIntelligence() {
 
         <p className="mt-4 max-w-3xl text-base leading-8 text-alabaster-muted">
           Browser-verified B2B buyer dossiers backed by live{" "}
-          <span className="font-semibold text-alabaster">&lt;30-day buying signals</span>, stack gap audits,{" "}
+          <span className="font-semibold text-alabaster">&lt;30-day buying signals</span>, 3-state stack-gap audits,{" "}
           <span className="font-semibold text-alabaster">SMTP-verified decision-maker emails</span> (&lt;2% bounce guarantee),
-          and founder-to-buyer outreach copy.
+          and isolated 90-day closed-loop outreach.
         </p>
 
         {/* 4 Metric Badges */}
@@ -76,10 +76,10 @@ export default function LeadIntelligence() {
           <div className="rounded-sm border border-harbor-line bg-harbor-navy/80 p-4">
             <div className="flex items-center gap-2 text-alabaster">
               <Zap size={17} className="text-teal-signal" />
-              <span className="font-mono text-sm font-semibold">$0 Upfront Pilot</span>
+              <span className="font-mono text-sm font-semibold">14-Day Deploy</span>
             </div>
             <p className="mt-1 font-mono text-[11px] uppercase tracking-tactical text-alabaster-ash">
-              Pay Only Post-Inspection
+              Isolated Infrastructure
             </p>
           </div>
         </div>
@@ -202,13 +202,13 @@ export default function LeadIntelligence() {
         )}
       </div>
 
-      {/* Transparent Pricing & Pilot Logic */}
+      {/* Deployment Pricing & Sprint Tiers */}
       <div className="mt-14">
         <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
           <div>
-            <p className="eyebrow">TRANSPARENT PRICING &amp; PILOT LOGIC</p>
+            <p className="eyebrow">ENGAGEMENT MODELS</p>
             <h3 className="mt-2 font-display text-2xl font-bold text-alabaster sm:text-3xl">
-              Inspect 10 Free Accounts Before You Spend a Dollar
+              High-ROI Deployment Sprints &amp; Perpetual Retainers
             </h3>
           </div>
           <Link
@@ -236,7 +236,7 @@ export default function LeadIntelligence() {
                 <h4 className="mt-2 font-display text-lg font-bold text-alabaster">
                   {tier.modelName}
                 </h4>
-                <div className="mt-3 flex items-baseline gap-1.5">
+                <div className="mt-3 flex flex-wrap items-baseline gap-1.5">
                   <span className="font-display text-3xl font-bold text-alabaster">
                     {tier.price}
                   </span>
@@ -246,7 +246,7 @@ export default function LeadIntelligence() {
                   {tier.bestFor}
                 </p>
                 <ul className="mt-4 space-y-2 border-t border-harbor-line pt-4 text-xs text-alabaster-muted">
-                  {tier.included.slice(0, 3).map((feat) => (
+                  {tier.included.map((feat) => (
                     <li key={feat} className="flex items-start gap-2">
                       <CheckCircle2 size={13} className="mt-0.5 shrink-0 text-amber-gold" />
                       <span>{feat}</span>
@@ -257,7 +257,7 @@ export default function LeadIntelligence() {
 
               <button
                 type="button"
-                onClick={() => openSniperModal(`${tier.modelName} (${tier.price})`)}
+                onClick={() => openSniperModal(tier.modalValue || tier.modelName)}
                 className={`mt-6 inline-flex w-full items-center justify-center gap-2 rounded-sm border px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-tactical transition-colors ${
                   tier.isPopular
                     ? "border-amber-gold bg-amber-gold text-obsidian hover:bg-amber-light"

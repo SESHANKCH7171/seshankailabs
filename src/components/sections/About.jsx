@@ -16,8 +16,8 @@ export default function About() {
           </h2>
           <p className="mt-5 text-base leading-8 text-alabaster-muted">
             Most agencies sell bloated retainers and generic templates; most AI shops ship fragile prompt wrappers.
-            Seshank AI Labs combines IIT Madras systems engineering with high-converting B2B execution—delivering
-            pipeline intelligence, 48-hour executive websites, and deterministic AI employees under one roof.
+            Seshank AI Labs combines IIT Madras systems engineering with revenue-focused B2B execution—deploying
+            perpetual AI SDR engines and 24/7 bilingual WhatsApp &amp; CRM AI qualifiers for US, UK, UAE, and KSA teams.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-4">
             <Link
@@ -42,16 +42,16 @@ export default function About() {
               <span className="text-alabaster">M.Tech — IIT Madras</span>
             </div>
             <div className="flex justify-between gap-4 border-b border-harbor-line/60 pb-2.5">
-              <span className="uppercase tracking-tactical text-alabaster-ash">Core Pillars</span>
-              <span className="text-amber-gold text-right">Lead Intel · Sites · AI Employees</span>
+              <span className="uppercase tracking-tactical text-alabaster-ash">Core Systems</span>
+              <span className="text-amber-gold text-right">AI SDR Engine · WhatsApp &amp; CRM AI</span>
             </div>
             <div className="flex justify-between gap-4 border-b border-harbor-line/60 pb-2.5">
-              <span className="uppercase tracking-tactical text-alabaster-ash">Channels</span>
-              <span className="text-teal-signal text-right">Websites · Outbound · WhatsApp &amp; CRM</span>
+              <span className="uppercase tracking-tactical text-alabaster-ash">Languages</span>
+              <span className="text-teal-signal text-right">Bilingual English &amp; Arabic</span>
             </div>
             <div className="flex justify-between gap-4">
               <span className="uppercase tracking-tactical text-alabaster-ash">Regions</span>
-              <span className="text-alabaster">GCC · UK · US Corridor</span>
+              <span className="text-alabaster">US · UK · UAE · KSA</span>
             </div>
           </div>
         </div>

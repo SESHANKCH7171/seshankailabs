@@ -1,37 +1,36 @@
 import { useState } from "react";
-import { Send, Mail, Crosshair, Globe, Cpu, Calendar, MessageCircle } from "lucide-react";
+import { Send, Mail, Crosshair, Calendar, MessageCircle, Cpu } from "lucide-react";
 import siteKnowledge from "../../../site_knowledge.json";
 
 const INTENT_PILLS = [
   {
-    id: "B2B Lead Pilot",
-    label: "B2B Lead Pilot",
-    subtitle: "10 free verified buyer dossiers",
+    id: "14-Day AI SDR Sprint",
+    label: "14-Day AI SDR Sprint",
+    subtitle: "$3K–$4K · 100 verified accounts & live handoff",
     icon: Crosshair,
-    bottleneckValue: "B2B Lead Pilot — Claim 10 Free Verified Accounts",
+    bottleneckValue: "14-Day AI SDR Deployment Sprint ($3K–$4K)",
   },
   {
-    id: "Executive Founder Website",
-    label: "Executive Founder Website",
-    subtitle: "48-hour executive site + custom AI chatbot",
-    icon: Globe,
-    bottleneckValue: "Executive Founder Website + Custom AI Chatbot",
+    id: "Bilingual WhatsApp + CRM AI",
+    label: "WhatsApp + CRM AI",
+    subtitle: "24/7 EN/AR qualifier & calendar booking",
+    icon: MessageCircle,
+    bottleneckValue: "24/7 Bilingual WhatsApp + CRM AI Employee",
   },
   {
-    id: "Custom AI Employee",
-    label: "Custom AI Employee",
-    subtitle: "AI SDRs, WhatsApp, Email & CRM workflows",
+    id: "Monthly Autonomous Engine",
+    label: "Monthly Engine",
+    subtitle: "$3.5K–$5K/mo · 200 accounts/mo perpetual SDR",
     icon: Cpu,
-    bottleneckValue: "Custom AI Employee — AI SDR / WhatsApp / CRM",
+    bottleneckValue: "Monthly Autonomous Revenue Engine ($3.5K–$5K/mo)",
   },
 ];
 
 const BOTTLENECK_OPTIONS = [
-  "B2B Lead Pilot — Claim 10 Free Verified Accounts",
-  "B2B Lead Intelligence — Pay-Per-Lead ($30) or 14-Day Sprint ($900)",
-  "Executive Founder Website + Custom AI Chatbot",
-  "Custom AI Employee — AI SDR / WhatsApp / CRM",
-  "Other — Strategic Discussion",
+  "14-Day AI SDR Deployment Sprint ($3K–$4K)",
+  "24/7 Bilingual WhatsApp + CRM AI Employee",
+  "Monthly Autonomous Revenue Engine ($3.5K–$5K/mo)",
+  "Request 3-Account Live Signal Walkthrough",
 ];
 
 const INITIAL_STATE = {
