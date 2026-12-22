@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { ArrowUpRight, ShieldCheck, MessageSquare, Crosshair } from "lucide-react";
+import { ArrowUpRight, ShieldCheck, Crosshair } from "lucide-react";
 import { gsap } from "gsap";
 import siteKnowledge from "../../../site_knowledge.json";
 import { openSniperModal } from "../../utils/sniperModal.js";
@@ -33,15 +33,11 @@ export default function Home() {
       ref={sectionRef}
       className="relative z-10 mx-auto flex min-h-[88vh] max-w-6xl flex-col justify-center px-5 pt-32 pb-20 sm:px-8 lg:px-10 scroll-mt-28"
     >
-      {/* Top Pill Badges */}
+      {/* Top Pill Badge */}
       <div data-hero-animate className="flex flex-wrap items-center gap-2.5">
         <span className="inline-flex items-center gap-1.5 rounded-sm border border-amber-gold/40 bg-amber-dim px-3 py-1 font-mono text-[11px] uppercase tracking-tactical text-amber-gold">
           <Crosshair size={12} />
-          01 · PERPETUAL AI SDR ENGINE
-        </span>
-        <span className="inline-flex items-center gap-1.5 rounded-sm border border-harbor-line bg-harbor-navy px-3 py-1 font-mono text-[11px] uppercase tracking-tactical text-alabaster-muted">
-          <MessageSquare size={12} className="text-teal-signal" />
-          02 · 24/7 BILINGUAL WHATSAPP &amp; CRM AI
+          PERPETUAL AI SDR &amp; LIVE SIGNAL ENGINE
         </span>
       </div>
 
@@ -50,7 +46,7 @@ export default function Home() {
         data-hero-animate
         className="mt-7 max-w-5xl font-display text-4xl font-bold leading-[1.08] tracking-tight text-alabaster sm:text-5xl lg:text-7xl"
       >
-        Autonomous <span className="text-amber-gold">AI Revenue Employees</span>{" "}
+        Autonomous <span className="text-amber-gold">AI SDR Infrastructure</span>{" "}
         for B2B Leaders.
       </h1>
 
@@ -60,9 +56,8 @@ export default function Home() {
         className="mt-7 max-w-3xl text-lg leading-8 text-alabaster-muted"
       >
         Engineered by Seshank Chinnapotula (M.Tech, IIT Madras): browser-verified
-        &lt;30-day buying-signal AI SDRs that protect your primary domain, and 24/7
-        bilingual Arabic/English WhatsApp &amp; CRM qualifiers built for US, UK, UAE,
-        and KSA teams.
+        &lt;30-day buying-signal AI SDRs that verify decision-makers, audit tech-stack
+        gaps, and run closed-loop outreach on isolated domains for US, UK, UAE, and KSA teams.
       </p>
 
       {/* Proof Strip */}

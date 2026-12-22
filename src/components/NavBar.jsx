@@ -221,7 +221,7 @@ export default function NavBar() {
               onClick={() => handleNavClick("services")}
               className="font-mono text-lg uppercase tracking-tactical text-amber-gold font-semibold"
             >
-              CORE AI SYSTEMS
+              AI SDR ENGINE
             </button>
             <button
               type="button"

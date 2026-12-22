@@ -75,7 +75,7 @@ export default function App() {
               © 2026 SESHANK AI LABS
             </span>
             <span className="font-mono text-xs tracking-tactical text-alabaster-ash">
-              PERPETUAL AI SDRs · 24/7 BILINGUAL WHATSAPP &amp; CRM AI
+              PERPETUAL AI SDR &amp; LIVE SIGNAL ENGINE · US, UK, UAE &amp; KSA
             </span>
             <a
               href="mailto:seshank@seshankailabs.com"

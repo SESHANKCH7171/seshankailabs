@@ -210,10 +210,7 @@ export default function SniperDossierModal({ isOpen, onClose, initialTier = "Req
                     Live Signal Proof (3 Verified Accounts + 15-Min Walkthrough · Complimentary)
                   </option>
                   <option value="14-Day AI SDR Deployment Sprint ($3K–$4K)">
-                    14-Day Deployment Sprint ($3,000 – $4,000 flat, 50% upfront)
-                  </option>
-                  <option value="24/7 Bilingual WhatsApp + CRM AI Employee">
-                    24/7 Bilingual WhatsApp + CRM AI Employee
+                    14-Day AI SDR Deployment Sprint ($3,000 – $4,000 flat, 50% upfront)
                   </option>
                   <option value="Monthly Autonomous Revenue Engine ($3.5K–$5K/mo)">
                     Autonomous Revenue Retainer ($3,500 – $5,000 / mo)

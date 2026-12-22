@@ -16,17 +16,13 @@ const QUICK_REPLIES = [
     faqId: "faq_lead_intel_pricing",
   },
   {
-    label: "Bilingual WhatsApp + CRM AI",
-    faqId: "faq_ai_employees_overview",
-  },
-  {
     label: "Book 15-Min Live Demo",
     faqId: "faq_how_to_book",
   },
 ];
 
 const INITIAL_GREETING =
-  "Ask about our Autonomous AI Revenue Employees: Perpetual AI SDR & Live Signal Engine (<2% bounce guarantee) or 24/7 Bilingual Arabic/English WhatsApp & CRM AI Qualifiers for US, UK, UAE & KSA teams.";
+  "Ask about our Perpetual AI SDR & Live Signal Engine: live <30-day buying signals, 3-state stack-gap audits, SMTP-verified decision-maker emails (<2% bounce guarantee), and isolated domain or co-pilot dispatch.";
 
 const LINK_SPLIT_REGEX =
   /(https?:\/\/[^\s)]+|[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g;
@@ -63,7 +59,7 @@ function findOfflineFaqReply(message) {
     return bestFaq.answer;
   }
 
-  return `Reach Seshank directly to discuss our Perpetual AI SDR Engine or 24/7 Bilingual WhatsApp & CRM AI Qualifier: book a 15-min live demo at ${siteKnowledge.contact.bookingUrl} or email ${siteKnowledge.contact.email}.`;
+  return `Reach Seshank directly to discuss our Perpetual AI SDR & Live Signal Engine: book a 15-min live demo at ${siteKnowledge.contact.bookingUrl} or email ${siteKnowledge.contact.email}.`;
 }
 
 function renderFormattedText(text) {
@@ -211,7 +207,7 @@ export default function ChatWidget() {
                   Seshank AI Labs
                 </p>
                 <p className="text-[11px] text-alabaster-muted">
-                  AI SDR Engine · Bilingual WhatsApp &amp; CRM AI
+                  Perpetual AI SDR &amp; Live Signal Engine
                 </p>
               </div>
             </div>

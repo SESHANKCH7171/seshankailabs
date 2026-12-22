@@ -1,21 +1,21 @@
 import { useState } from "react";
-import { Send, Mail, Crosshair, Calendar, MessageCircle, Cpu } from "lucide-react";
+import { Send, Mail, Crosshair, Calendar, MessageCircle, Cpu, Radar } from "lucide-react";
 import siteKnowledge from "../../../site_knowledge.json";
 
 const INTENT_PILLS = [
+  {
+    id: "Request 3-Account Demo",
+    label: "Request 3-Account Demo",
+    subtitle: "Complimentary live signal walkthrough on your ICP",
+    icon: Radar,
+    bottleneckValue: "Request 3-Account Live Signal Walkthrough",
+  },
   {
     id: "14-Day AI SDR Sprint",
     label: "14-Day AI SDR Sprint",
     subtitle: "$3K–$4K · 100 verified accounts & live handoff",
     icon: Crosshair,
     bottleneckValue: "14-Day AI SDR Deployment Sprint ($3K–$4K)",
-  },
-  {
-    id: "Bilingual WhatsApp + CRM AI",
-    label: "WhatsApp + CRM AI",
-    subtitle: "24/7 EN/AR qualifier & calendar booking",
-    icon: MessageCircle,
-    bottleneckValue: "24/7 Bilingual WhatsApp + CRM AI Employee",
   },
   {
     id: "Monthly Autonomous Engine",
@@ -27,10 +27,9 @@ const INTENT_PILLS = [
 ];
 
 const BOTTLENECK_OPTIONS = [
-  "14-Day AI SDR Deployment Sprint ($3K–$4K)",
-  "24/7 Bilingual WhatsApp + CRM AI Employee",
-  "Monthly Autonomous Revenue Engine ($3.5K–$5K/mo)",
   "Request 3-Account Live Signal Walkthrough",
+  "14-Day AI SDR Deployment Sprint ($3K–$4K)",
+  "Monthly Autonomous Revenue Engine ($3.5K–$5K/mo)",
 ];
 
 const INITIAL_STATE = {

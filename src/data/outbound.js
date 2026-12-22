@@ -203,11 +203,11 @@ export const pricingTiers = [
     period: "flat, 50% upfront",
     upfront: "Live handoff in 14 days",
     included: [
-      "Full custom AI SDR or Bilingual WhatsApp/CRM AI Employee configured to your ICP",
+      "Full custom AI SDR & Live Signal Engine configured to your ICP",
       "100 browser-verified signal accounts with stack-gap audits",
       "Isolated secondary-domain infrastructure & live handoff in 14 days",
     ],
-    bestFor: "US, UK, UAE, and KSA teams ready to stand up a production AI SDR or bilingual qualifier without hiring manual SDR overhead.",
+    bestFor: "US, UK, UAE, and KSA teams ready to stand up a production AI SDR engine without hiring manual SDR overhead.",
     cta: "Lock a Q1 Sprint Slot",
     modalValue: "14-Day AI SDR Deployment Sprint ($3K–$4K)",
     href: "mailto:seshank@seshankailabs.com?subject=14-Day%20Deployment%20Sprint%20($3K-$4K)",
@@ -225,7 +225,7 @@ export const pricingTiers = [
       "Live <30-day signal monitoring & intelligent reply triage",
       "Dedicated engineering support and ongoing optimization",
     ],
-    bestFor: "High-growth B2B teams scaling perpetual outbound and 24/7 bilingual qualification across multiple regions and verticals.",
+    bestFor: "High-growth B2B teams scaling perpetual outbound with continuous signal monitoring across multiple regions and verticals.",
     cta: "Deploy Monthly Engine",
     modalValue: "Monthly Autonomous Revenue Engine ($3.5K–$5K/mo)",
     href: "mailto:seshank@seshankailabs.com?subject=Monthly%20Autonomous%20Revenue%20Engine",
@@ -252,7 +252,7 @@ export const leadIntelFaqs = [
   {
     question: "How do the 14-Day Sprint and Monthly Retainer work?",
     answer:
-      "Start with a complimentary 3-account live signal walkthrough to see the engine running on your ICP. From there, deploy a 14-Day Deployment Sprint ($3,000–$4,000 flat, 50% upfront) for a full custom AI SDR or Bilingual WhatsApp/CRM AI Employee plus 100 verified signal accounts, or scale with the Autonomous Revenue Retainer ($3,500–$5,000/mo) for 200 accounts/month with 90-day cooldown recycling and dedicated engineering support.",
+      "Start with a complimentary 3-account live signal walkthrough to see the engine running on your ICP. From there, deploy a 14-Day Deployment Sprint ($3,000–$4,000 flat, 50% upfront) for a full custom AI SDR engine plus 100 verified signal accounts, or scale with the Autonomous Revenue Retainer ($3,500–$5,000/mo) for 200 accounts/month with 90-day cooldown recycling and dedicated engineering support.",
   },
 ];
 
