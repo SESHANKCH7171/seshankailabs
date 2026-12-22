@@ -20,6 +20,7 @@ import { openSniperModal } from "../../utils/sniperModal.js";
 
 export default function LeadIntelligence() {
   const [proofView, setProofView] = useState("comparison");
+  const [hoveredTier, setHoveredTier] = useState(null);
 
   return (
     <section
@@ -219,56 +220,64 @@ export default function LeadIntelligence() {
           </Link>
         </div>
 
-        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {pricingTiers.map((tier) => (
-            <div
-              key={tier.tier}
-              className={`flex flex-col justify-between rounded-sm border p-6 transition-all ${
-                tier.isPopular
-                  ? "border-amber-gold bg-harbor-card shadow-gold"
-                  : "border-harbor-line bg-harbor-navy/80"
-              }`}
-            >
-              <div>
-                <span className="font-mono text-[10px] uppercase tracking-tactical text-amber-gold">
-                  {tier.badge}
-                </span>
-                <h4 className="mt-2 font-display text-lg font-bold text-alabaster">
-                  {tier.modelName}
-                </h4>
-                <div className="mt-3 flex flex-wrap items-baseline gap-1.5">
-                  <span className="font-display text-3xl font-bold text-alabaster">
-                    {tier.price}
-                  </span>
-                  <span className="font-mono text-xs text-alabaster-ash">{tier.period}</span>
-                </div>
-                <p className="mt-3 text-xs leading-relaxed text-alabaster-muted">
-                  {tier.bestFor}
-                </p>
-                <ul className="mt-4 space-y-2 border-t border-harbor-line pt-4 text-xs text-alabaster-muted">
-                  {tier.included.map((feat) => (
-                    <li key={feat} className="flex items-start gap-2">
-                      <CheckCircle2 size={13} className="mt-0.5 shrink-0 text-amber-gold" />
-                      <span>{feat}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <button
-                type="button"
-                onClick={() => openSniperModal(tier.modalValue || tier.modelName)}
-                className={`mt-6 inline-flex w-full items-center justify-center gap-2 rounded-sm border px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-tactical transition-colors ${
-                  tier.isPopular
-                    ? "border-amber-gold bg-amber-gold text-obsidian hover:bg-amber-light"
-                    : "border-harbor-line bg-obsidian text-alabaster-muted hover:border-amber-gold hover:text-amber-gold"
+        <div
+          className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+          onMouseLeave={() => setHoveredTier(null)}
+        >
+          {pricingTiers.map((tier) => {
+            const isActive =
+              hoveredTier !== null ? hoveredTier === tier.tier : tier.isPopular;
+            return (
+              <div
+                key={tier.tier}
+                onMouseEnter={() => setHoveredTier(tier.tier)}
+                className={`flex flex-col justify-between rounded-sm border p-6 transition-all duration-300 ${
+                  isActive
+                    ? "border-amber-gold bg-harbor-card shadow-gold"
+                    : "border-harbor-line bg-harbor-navy/80"
                 }`}
               >
-                {tier.cta}
-                <ArrowUpRight size={13} />
-              </button>
-            </div>
-          ))}
+                <div>
+                  <span className="font-mono text-[10px] uppercase tracking-tactical text-amber-gold">
+                    {tier.badge}
+                  </span>
+                  <h4 className="mt-2 font-display text-lg font-bold text-alabaster">
+                    {tier.modelName}
+                  </h4>
+                  <div className="mt-3 flex flex-wrap items-baseline gap-1.5">
+                    <span className="font-display text-3xl font-bold text-alabaster">
+                      {tier.price}
+                    </span>
+                    <span className="font-mono text-xs text-alabaster-ash">{tier.period}</span>
+                  </div>
+                  <p className="mt-3 text-xs leading-relaxed text-alabaster-muted">
+                    {tier.bestFor}
+                  </p>
+                  <ul className="mt-4 space-y-2 border-t border-harbor-line pt-4 text-xs text-alabaster-muted">
+                    {tier.included.map((feat) => (
+                      <li key={feat} className="flex items-start gap-2">
+                        <CheckCircle2 size={13} className="mt-0.5 shrink-0 text-amber-gold" />
+                        <span>{feat}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => openSniperModal(tier.modalValue || tier.modelName)}
+                  className={`mt-6 inline-flex w-full items-center justify-center gap-2 rounded-sm border px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-tactical transition-colors duration-300 ${
+                    isActive
+                      ? "border-amber-gold bg-amber-gold text-obsidian hover:bg-amber-light"
+                      : "border-harbor-line bg-obsidian text-alabaster-muted hover:border-amber-gold hover:text-amber-gold"
+                  }`}
+                >
+                  {tier.cta}
+                  <ArrowUpRight size={13} />
+                </button>
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>
