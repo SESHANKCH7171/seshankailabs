@@ -4,7 +4,7 @@
     "founder": "Seshank Chinnapotula",
     "credentials": "M.Tech, IIT Madras",
     "regions": ["US", "UK", "UAE", "KSA"],
-    "positioning": "Three high-leverage growth systems for B2B leaders: B2B Lead Intelligence, Executive Founder Websites with a Custom AI Chatbot included, and Custom AI Employees."
+    "positioning": "Perpetual AI SDR & Live Signal Engine for B2B Leaders: browser-verified <30-day buying-signal AI SDRs that verify decision-makers, audit tech-stack gaps, and run closed-loop outreach on isolated domains or in co-pilot approval mode."
   },
   "contact": {
     "email": "seshank@seshankailabs.com",
@@ -13,193 +13,131 @@
   },
   "services": [
     {
-      "id": "b2b_lead_intelligence",
-      "name": "B2B Lead Intelligence",
-      "summary": "Browser-verified B2B buyer dossiers backed by <30-day live hiring and tech-stack signals, multi-step SMTP-verified emails (<2% bounce guarantee), and peer-to-peer outreach copy.",
+      "id": "perpetual_ai_sdr_engine",
+      "name": "Perpetual AI SDR & Live Signal Engine",
+      "summary": "Replaces $80K+/yr manual SDR overhead. Tracks live <30-day ATS/tech-stack signals (Greenhouse, Ashby, Lever), executes 3-state stack-gap audits, enforces multi-step SMTP verification (<2% hard-bounce guarantee), and runs 90-day closed-loop outreach on isolated secondary domains or in human-in-the-loop co-pilot mode.",
+      "pipeline": [
+        "01. Signal Scout: Live <30-day Greenhouse / Ashby / Lever triggers",
+        "02. Adversarial Verifier: Cross-checks ICP fit + SMTP-verified buyer emails (<2% bounce SLA)",
+        "03. Outreach Dispatch: Isolated secondary domain or co-pilot approval mode"
+      ],
       "pricing": {
-        "freeSample": "$0 for 10 browser-verified sniper accounts",
-        "payPerLead": "$30 per verified lead post-inspection ($450 for 15 or $900 for 30), $0 retainer",
-        "sprint": "$900 for a 14-day 30-to-50 account outbound sprint",
-        "monthlyEngine": "$2,500+/month for continuous monthly pipeline intelligence"
+        "liveSignalProof": "Complimentary — 3 browser-verified target accounts with live <30-day proof links + 15-minute live technical walkthrough on your ICP",
+        "deploymentSprint": "$3,000 – $4,000 flat (50% upfront) — Full custom AI SDR & Live Signal Engine configured to your ICP, 100 verified signal accounts, isolated secondary-domain infrastructure, and live handoff in 14 days",
+        "autonomousRetainer": "$3,500 – $5,000 / mo — Continuous 200-account/month perpetual AI SDR with 90-day cooldown recycling, live <30-day signal monitoring, reply triage, and dedicated engineering support"
       },
       "guarantees": [
-        "<2% hard bounce guarantee with 1-for-1 free replacement",
-        "100% primary-domain safe with zero fake personas or burner blasts"
+        "<2% hard-bounce guarantee with 1-for-1 free replacement",
+        "100% primary-domain safe with isolated secondary-domain infrastructure or co-pilot mode",
+        "Live deployment in 14 days"
       ]
-    },
-    {
-      "id": "executive_founder_websites",
-      "name": "Executive & Founder Websites + Custom AI Chatbot (Included)",
-      "summary": "Dark-luxury positioning sites for B2B founders, managing partners, and executives—shipped with a live preview in 48 hours and a Custom AI Chatbot trained on your profile, offers, and calendar included.",
-      "pricing": {
-        "startingAt": "Starting at $750",
-        "delivery": "48-hour live interactive preview",
-        "options": "Optional bilingual English & Arabic (EN/AR) support"
-      }
-    },
-    {
-      "id": "custom_ai_employees",
-      "name": "Custom AI Employees",
-      "summary": "Dedicated AI SDRs and operational concierges custom-built from your real job descriptions and daily SOPs, connected across WhatsApp, Email, and CRM with human-in-the-loop approval.",
-      "pricing": {
-        "model": "Custom Scope — starts with a free workflow audit"
-      }
     }
   ],
   "faqs": [
     {
-      "id": "faq_exec_sites_overview",
-      "category": "executive_websites",
-      "question": "What is included in Executive Founder Websites and is the AI chatbot included?",
-      "keywords": ["executive", "founder", "website", "site", "chatbot", "included", "48", "preview"],
-      "answer": "Our Executive Founder Websites start at $750 with a live interactive preview in 48 hours. Every build includes custom executive positioning copy, dark-luxury design, and a Custom AI Chatbot trained on your profile, offers, and calendar booking links—with optional English & Arabic bilingual support. Book a 15-min call at https://cal.com/seshank-ai-labs/15min or email seshank@seshankailabs.com to get started."
-    },
-    {
       "id": "faq_lead_intel_pricing",
-      "category": "lead_intelligence",
-      "question": "What does B2B Lead Intelligence cost and how does pricing work?",
-      "keywords": ["lead", "intelligence", "pricing", "cost", "price", "sprint", "900", "30", "2500", "sample", "free"],
-      "answer": "You can start with a $0 Free Pilot of 10 browser-verified sniper accounts. After inspection, choose Pay-Per-Lead ($30/lead, $0 retainer), a $900 14-day outbound sprint (30-50 accounts), or a $2,500+/month ongoing pipeline engine. Claim your free 10-account sample at https://cal.com/seshank-ai-labs/15min or seshank@seshankailabs.com."
+      "category": "pricing",
+      "question": "What does the Perpetual AI SDR & Live Signal Engine cost and how does pricing work?",
+      "keywords": ["pricing", "cost", "price", "sprint", "retainer", "monthly", "3000", "4000", "3500", "5000", "sdr", "engine", "perpetual", "how much", "demo", "sample", "free"],
+      "answer": "Start with our complimentary Live Signal Proof: 3 browser-verified target accounts with live <30-day proof links + a 15-minute live walkthrough. From there, choose the 14-Day Deployment Sprint ($3,000–$4,000 flat, 50% upfront; custom engine + 100 verified accounts + isolated domains) or the Autonomous Revenue Retainer ($3,500–$5,000/mo; 200 accounts/month + 90-day recycling + reply triage). Book at https://cal.com/seshank-ai-labs/15min or email seshank@seshankailabs.com."
     },
     {
-      "id": "faq_ai_employees_overview",
-      "category": "ai_employees",
-      "question": "What are Custom AI Employees and how do they work?",
-      "keywords": ["custom", "ai", "employee", "employees", "sdr", "whatsapp", "email", "crm", "sop", "workflow"],
-      "answer": "Custom AI Employees are dedicated AI SDRs and operational concierges built around your team's real job descriptions and daily SOPs—not generic SaaS wrappers. They connect across WhatsApp, Email, and your CRM with human-in-the-loop approval before outreach goes live. Pricing is Custom Scope starting with a free workflow audit at https://cal.com/seshank-ai-labs/15min."
+      "id": "faq_how_it_runs",
+      "category": "system",
+      "question": "How does the Perpetual AI SDR & Live Signal Engine work?",
+      "keywords": ["how", "work", "runs", "pipeline", "scout", "verifier", "dispatch", "steps", "architecture", "system"],
+      "answer": "It runs as a 3-step pipeline: (1) Signal Scout tracks live <30-day Greenhouse, Ashby, and Lever triggers; (2) Adversarial Verifier cross-checks ICP fit, runs 3-state stack-gap audits, and SMTP-verifies decision-maker emails (<2% bounce SLA); (3) Outreach Dispatch executes 90-day closed-loop sequences on isolated secondary domains or in human-in-the-loop co-pilot approval mode. Book a 15-min live demo at https://cal.com/seshank-ai-labs/15min."
+    },
+    {
+      "id": "faq_live_signal_proof",
+      "category": "pricing",
+      "question": "How does the complimentary 3-account Live Signal Proof demo work?",
+      "keywords": ["3", "three", "account", "proof", "walkthrough", "demo", "trial", "sample", "complimentary", "free"],
+      "answer": "Share your target ICP and any exclusions, and we'll prepare 3 browser-verified target accounts with live <30-day hiring/stack proof links and walk you through the engine running on your ICP during a 15-minute live call—completely complimentary. Book directly at https://cal.com/seshank-ai-labs/15min or email seshank@seshankailabs.com."
+    },
+    {
+      "id": "faq_14_day_sprint",
+      "category": "pricing",
+      "question": "What is included in the 14-Day Deployment Sprint ($3,000 – $4,000)?",
+      "keywords": ["14", "14-day", "sprint", "deployment", "3000", "4000", "3k", "4k", "100", "handoff", "upfront"],
+      "answer": "The 14-Day Deployment Sprint ($3,000–$4,000 flat, 50% upfront) includes a full custom Perpetual AI SDR & Live Signal Engine configured to your ICP, 100 browser-verified signal accounts with 3-state stack-gap audits, isolated secondary-domain infrastructure, and live handoff in 14 days. Lock a Q1 slot at https://cal.com/seshank-ai-labs/15min."
+    },
+    {
+      "id": "faq_monthly_retainer",
+      "category": "pricing",
+      "question": "What is included in the Autonomous Revenue Retainer ($3,500 – $5,000/mo)?",
+      "keywords": ["3500", "5000", "3.5k", "5k", "retainer", "monthly", "200", "cooldown", "recycling", "ongoing", "scale"],
+      "answer": "The Autonomous Revenue Retainer ($3,500–$5,000/mo) delivers a continuous 200-account/month perpetual AI SDR with 90-day cooldown recycling, live <30-day signal monitoring, intelligent reply triage, and dedicated engineering support. Discuss scope at https://cal.com/seshank-ai-labs/15min or seshank@seshankailabs.com."
     },
     {
       "id": "faq_how_to_book",
       "category": "contact_booking",
-      "question": "How do I book a call, message on WhatsApp, or contact Seshank directly?",
-      "keywords": ["book", "call", "calendar", "cal", "whatsapp", "contact", "email", "talk", "meeting", "schedule"],
-      "answer": "You can book a 15-minute call directly at https://cal.com/seshank-ai-labs/15min, email Seshank directly at seshank@seshankailabs.com, or reach out via the WhatsApp button in the action bar below. Replies typically arrive within 24 hours."
-    },
-    {
-      "id": "faq_free_10_lead_pilot",
-      "category": "lead_intelligence",
-      "question": "How does the $0 Free 10-account lead sample work?",
-      "keywords": ["free", "10", "ten", "pilot", "sample", "trial", "upfront", "test"],
-      "answer": "Share your target ICP and a few competitor or existing-client exclusions, and we deliver 10 browser-verified buyer dossiers with live <30-day buying signals, verified work emails, and custom outreach drafts within 48 hours at $0 upfront cost. Request yours via https://cal.com/seshank-ai-labs/15min or seshank@seshankailabs.com."
+      "question": "How do I book a 15-min live demo or contact Seshank directly?",
+      "keywords": ["book", "call", "calendar", "cal", "contact", "email", "talk", "meeting", "schedule", "whatsapp", "demo"],
+      "answer": "Book a 15-minute live demo directly at https://cal.com/seshank-ai-labs/15min, email Seshank at seshank@seshankailabs.com, or tap WhatsApp in the action bar below. Replies typically arrive within 24 hours."
     },
     {
       "id": "faq_bounce_guarantee",
-      "category": "pricing_guarantees",
-      "question": "What is the <2% bounce guarantee on B2B leads?",
-      "keywords": ["bounce", "2%", "guarantee", "smtp", "deliverability", "replacement", "verify", "verified"],
-      "answer": "Every email in our B2B Lead Intelligence dossiers passes multi-step SMTP verification before delivery. We guarantee a <2% hard bounce ceiling—if any delivered address hard bounces, we replace it 1-for-1 at zero extra charge."
+      "category": "guarantees",
+      "question": "What is the <2% hard-bounce guarantee?",
+      "keywords": ["bounce", "2%", "guarantee", "smtp", "deliverability", "replacement", "verify", "verified", "email"],
+      "answer": "Every decision-maker email passes multi-step SMTP verification and catch-all filtering before dispatch. We guarantee a <2% hard-bounce ceiling—if any delivered address ever bounces, it is replaced 1-for-1 at no extra charge."
     },
     {
       "id": "faq_domain_safety",
-      "category": "pricing_guarantees",
-      "question": "Is your outbound safe for our primary company domain?",
-      "keywords": ["domain", "safe", "safety", "spam", "burner", "persona", "reputation", "linkedin"],
-      "answer": "Yes, 100% primary-domain safe. We never send automated blasts from fake personas or shared burner domains. Leads and tailored multi-touch sequences are delivered cleanly in a Google Sheet or approval desk so your team sends safely from your own warmed inbox and LinkedIn."
+      "category": "guarantees",
+      "question": "Is outreach safe for our primary company domain?",
+      "keywords": ["domain", "safe", "safety", "spam", "burner", "persona", "reputation", "isolated", "secondary", "copilot", "co-pilot"],
+      "answer": "Yes—100% primary-domain safe. We never blast from fake personas or risk your main corporate domain. Outreach runs on isolated secondary domains or in human-in-the-loop co-pilot approval mode so your team keeps full control over every message."
     },
     {
       "id": "faq_buying_signals",
-      "category": "lead_intelligence",
+      "category": "system",
       "question": "How do you source live buying signals instead of static scraped lists?",
-      "keywords": ["signals", "30-day", "fresh", "scraper", "apollo", "hiring", "stack", "dossier", "research"],
-      "answer": "Instead of exporting stale static contact databases, we verify active <30-day hiring triggers, tech-stack gaps, and clickable source URLs across company sites and live job boards. Each account includes why they need your solution now and an opening hook tied to that signal."
+      "keywords": ["signals", "30-day", "fresh", "scraper", "apollo", "hiring", "greenhouse", "ashby", "lever", "stack", "research", "generic"],
+      "answer": "Unlike static databases or generic AI SDRs, our Signal Scout tracks active <30-day hiring and tech-stack triggers on Greenhouse, Ashby, and Lever, then pairs each account with a 3-state stack-gap audit and verified source URLs proving why they need you now."
     },
     {
-      "id": "faq_whats_inside_dossier",
-      "category": "lead_intelligence",
-      "question": "What do we receive in a B2B Lead Intelligence deliverable?",
-      "keywords": ["deliverable", "sheet", "dossier", "include", "emails", "sequences", "tab"],
-      "answer": "You receive a structured 2-tab deliverable: Tab 1 holds verified decision-makers, domains, SMTP-verified emails, clickable <30-day buying triggers, and tool-gap notes; Tab 2 holds ready-to-send multi-touch emails (<75 words, zero fluff) and LinkedIn connection notes."
+      "id": "faq_vs_generic_sdr",
+      "category": "system",
+      "question": "Why choose this over generic AI SDR tools like Apollo, Explee, or 11x?",
+      "keywords": ["apollo", "explee", "11x", "compare", "comparison", "difference", "vs", "better", "manual", "80k"],
+      "answer": "Generic AI SDRs rely on stale databases, surface-level bio flattery, and burner domains that hurt reply rates. Our engine replaces $80K+/yr manual SDR overhead with live <30-day triggers, 3-state stack-gap audits, <2% SMTP-verified emails, and isolated domain or co-pilot dispatch. Book a live walkthrough at https://cal.com/seshank-ai-labs/15min."
     },
     {
-      "id": "faq_14_day_sprint",
-      "category": "lead_intelligence",
-      "question": "What is included in the $900 14-day outbound sprint?",
-      "keywords": ["900", "sprint", "14-day", "14", "30", "50", "accounts"],
-      "answer": "The $900 14-day sprint delivers 30 to 50 deeply researched, ICP-verified accounts with decision-maker emails, live trigger citations, competitor exclusions, and customized multi-channel sequences ready for your team to launch immediately."
+      "id": "faq_human_approval",
+      "category": "guarantees",
+      "question": "Can we approve messages before anything is sent?",
+      "keywords": ["approve", "approval", "human", "loop", "control", "review", "draft", "copilot", "co-pilot"],
+      "answer": "Yes. The engine supports human-in-the-loop co-pilot approval mode alongside DNC and competitor exclusion rules, so nothing reaches prospects without your sign-off if you prefer manual review."
     },
     {
-      "id": "faq_monthly_engine",
-      "category": "lead_intelligence",
-      "question": "Who is the $2,500+/month monthly pipeline engine designed for?",
-      "keywords": ["2500", "monthly", "retainer", "pipeline", "engine", "ongoing", "scale"],
-      "answer": "The $2,500+/month plan is built for B2B SaaS and consulting teams that want continuous weekly fresh buyer dossiers, ongoing trigger monitoring, and updated outbound sequences without hiring full-time SDR researchers."
-    },
-    {
-      "id": "faq_exec_site_48h",
-      "category": "executive_websites",
-      "question": "How fast do you deliver an Executive Founder Website?",
-      "keywords": ["48", "hours", "fast", "timeline", "delivery", "turnaround", "build"],
-      "answer": "We deliver a live, interactive preview of your Executive Founder Website—complete with tailored copy and your integrated Custom AI Chatbot—within 48 hours of kicking off, with zero bloated agency timelines."
-    },
-    {
-      "id": "faq_exec_site_bilingual",
-      "category": "executive_websites",
-      "question": "Can you build bilingual English and Arabic executive websites?",
-      "keywords": ["arabic", "bilingual", "english", "ksa", "uae", "dubai", "riyadh", "rtl", "language"],
-      "answer": "Yes. Executive Founder Websites include optional bilingual English & Arabic (EN/AR) support so founders and managing partners across the UAE, Saudi Arabia, UK, and US can convert both regional and international visitors."
-    },
-    {
-      "id": "faq_chatbot_training",
-      "category": "executive_websites",
-      "question": "What is your included website chatbot trained on?",
-      "keywords": ["trained", "knowledge", "faq", "calendar", "hallucinate", "accurate", "chatbot"],
-      "answer": "Your included Custom AI Chatbot is grounded strictly in your executive profile, service offers, pricing rules, and approved FAQ answers, with direct booking and WhatsApp links so visitors get accurate answers without hallucinated claims."
-    },
-    {
-      "id": "faq_exec_site_pricing",
-      "category": "executive_websites",
-      "question": "How much does an Executive Founder Website with a chatbot cost?",
-      "keywords": ["750", "website cost", "website price", "site price", "how much site"],
-      "answer": "Executive Founder Websites start at $750, which includes executive positioning copy, responsive dark-luxury design, a 48-hour live preview, and your Custom AI Chatbot. Book a quick scope chat at https://cal.com/seshank-ai-labs/15min."
-    },
-    {
-      "id": "faq_ai_employee_channels",
-      "category": "ai_employees",
-      "question": "Which channels can Custom AI Employees connect to?",
-      "keywords": ["channels", "whatsapp", "email", "crm", "hubspot", "salesforce", "hostinger", "inbox"],
-      "answer": "Custom AI Employees connect across WhatsApp, Email (SMTP/IMAP), and your CRM workflows—handling lead triage, research, follow-up drafting, and calendar routing while keeping human approval in control."
-    },
-    {
-      "id": "faq_ai_employee_approval",
-      "category": "ai_employees",
-      "question": "Can we approve messages before our AI Employee sends anything?",
-      "keywords": ["approve", "approval", "human", "loop", "control", "review", "draft"],
-      "answer": "Yes. Every Custom AI Employee includes human-in-the-loop approval desks and do-not-contact (DNC) exclusion rules so nothing reaches prospects or clients without your sign-off."
-    },
-    {
-      "id": "faq_ai_employee_pricing",
-      "category": "ai_employees",
-      "question": "How is a Custom AI Employee scoped and priced?",
-      "keywords": ["custom scope", "ai employee cost", "ai employee price", "audit", "scope"],
-      "answer": "Custom AI Employees are scoped based on your team's workflows, channels, and volume. Every engagement starts with a free workflow audit where we map your SOPs before quoting a fixed build or pilot. Schedule yours at https://cal.com/seshank-ai-labs/15min."
+      "id": "faq_competitor_exclusions",
+      "category": "guarantees",
+      "question": "Can we exclude existing clients and competitors?",
+      "keywords": ["exclude", "exclusion", "competitor", "existing", "clients", "dnc", "blacklist"],
+      "answer": "Yes. Before research or outreach runs, you specify existing clients, portfolio conflicts, and competitor keywords so they are strictly filtered out and never contacted."
     },
     {
       "id": "faq_regions_served",
       "category": "contact_booking",
-      "question": "Which countries and timezones does Seshank AI Labs work with?",
-      "keywords": ["regions", "countries", "us", "uk", "uae", "ksa", "dubai", "riyadh", "london", "timezone"],
-      "answer": "We serve B2B founders, SaaS teams, and advisory firms across the US, UK, UAE, and Saudi Arabia (KSA), aligning lead signals, bilingual options, and outreach send windows to each local corridor."
+      "question": "Which countries and regions does Seshank AI Labs serve?",
+      "keywords": ["regions", "countries", "us", "uk", "uae", "ksa", "dubai", "riyadh", "london", "timezone", "saudi"],
+      "answer": "We serve B2B leaders and high-growth teams across the US, UK, UAE, and Saudi Arabia (KSA), aligning live signal monitoring and outreach send windows to each regional corridor."
     },
     {
       "id": "faq_founder_background",
       "category": "contact_booking",
       "question": "Who founded Seshank AI Labs?",
-      "keywords": ["who", "founder", "seshank", "iit", "madras", "background", "about"],
-      "answer": "Seshank AI Labs was founded by Seshank Chinnapotula (M.Tech, IIT Madras). We focus on three practical revenue systems: B2B Lead Intelligence, 48-hour Executive Founder Websites with AI Chatbots, and Custom AI Employees."
+      "keywords": ["who", "founder", "seshank", "iit", "madras", "background", "about", "engineering", "dispatch"],
+      "answer": "Seshank AI Labs was founded by Seshank Chinnapotula (M.Tech, IIT Madras). We focus exclusively on our Perpetual AI SDR & Live Signal Engine for B2B leaders across the US, UK, UAE, and KSA. Explore our 6 engineering field reports on /engineering or book a demo at https://cal.com/seshank-ai-labs/15min."
     },
     {
-      "id": "faq_competitor_exclusions",
-      "category": "pricing_guarantees",
-      "question": "Can we exclude existing clients and competitors from lead lists?",
-      "keywords": ["exclude", "exclusion", "competitor", "existing clients", "dnc", "blacklist"],
-      "answer": "Yes. Before any research or outreach runs, you can specify existing clients, portfolio conflicts, and competitor keywords so they are strictly filtered out and never contacted."
-    },
-    {
-      "id": "faq_which_service_first",
-      "category": "contact_booking",
-      "question": "Which of the three services should we start with?",
-      "keywords": ["start", "which", "recommend", "first", "choose", "best"],
-      "answer": "If you need immediate sales pipeline, start with the $0 Free 10-account B2B Lead Intelligence pilot. If inbound visitors or cold clicks aren't converting, start with a 48-hour Executive Founder Website + AI Chatbot ($750+). If repetitive outbound or intake tasks are slowing your team down, book a free Custom AI Employee workflow audit at https://cal.com/seshank-ai-labs/15min."
+      "id": "faq_other_services",
+      "category": "system",
+      "question": "Do you still offer executive websites, $30/lead batches, or bilingual WhatsApp/CRM AI builds?",
+      "keywords": ["website", "websites", "executive", "site", "750", "900", "30", "48", "whatsapp", "arabic", "bilingual", "crm", "qualifier"],
+      "answer": "We've streamlined our studio to focus 100% on one flagship system: the Perpetual AI SDR & Live Signal Engine (complimentary 3-account Live Signal Proof, $3,000–$4,000 14-Day Sprint, or $3,500–$5,000/mo Retainer). Book a 15-min live demo at https://cal.com/seshank-ai-labs/15min or email seshank@seshankailabs.com to see it running on your ICP."
     }
   ]
 }

@@ -117,7 +117,7 @@ export function matchLocalFaq(message, knowledge = SITE_KNOWLEDGE) {
       : "";
 
   return {
-    reply: `Seshank AI Labs focuses on three systems: B2B Lead Intelligence ($0 10-lead pilot), Executive Founder Websites with a Custom AI Chatbot included (from $750, 48-hour preview), and Custom AI Employees (WhatsApp, Email & CRM). Book a 15-min call at ${bookingUrl}${whatsappPart}, or email ${email}.`,
+    reply: `Seshank AI Labs builds one flagship system: the Perpetual AI SDR & Live Signal Engine (<30-day buying signals, 3-state stack-gap audits, <2% bounce guarantee, isolated domains or co-pilot mode). Start with a complimentary 3-account Live Signal Proof, a 14-Day Deployment Sprint ($3,000–$4,000), or the Autonomous Revenue Retainer ($3,500–$5,000/mo). Book a 15-min demo at ${bookingUrl}${whatsappPart}, or email ${email}.`,
     tier: "default_fallback",
     matched_id: "fallback",
     confidence: null,
@@ -184,7 +184,8 @@ async function answerWithGemini(message, history, knowledge) {
   const systemInstruction = [
     "You are the concise assistant for Seshank AI Labs.",
     "Answer in strictly under 65 words using ONLY facts from the provided site_knowledge JSON.",
-    "Position ONLY the 3 services: B2B Lead Intelligence, Executive & Founder Websites + Custom AI Chatbot (Included), and Custom AI Employees.",
+    "Position ONLY our single flagship system: the Perpetual AI SDR & Live Signal Engine (complimentary 3-account Live Signal Proof, $3,000–$4,000 14-Day Deployment Sprint, or $3,500–$5,000/mo Autonomous Revenue Retainer).",
+    "Do NOT offer or pitch removed services (Executive Websites, $750 builds, $30/lead batches, $900 sprints, $0 10-account pilots, or bilingual WhatsApp/CRM AI qualifiers).",
     "Never pitch backend engineering frameworks or internals (no LangGraph, FastAPI, NeMo Guardrails, Pydantic, PyRIT).",
     "Always include the most relevant direct contact action (bookingUrl, whatsappUrl, or email).",
     `site_knowledge JSON: ${compactContext}`,
